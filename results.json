@@ -15,10 +15,10 @@
     "powerballAustralia": 10
   },
   "snapshot": {
-    "generatedAt": "2026-11-28T19:23:41.744Z",
-    "sourceFetchedAt": "2026-11-28T19:23:41.744Z",
+    "generatedAt": "2026-11-28T19:44:07.431Z",
+    "sourceFetchedAt": "2026-11-28T19:44:07.431Z",
     "updaterVersion": "update-results-db@2.0",
-    "snapshotVersion": "9b2af803a7a73008",
+    "snapshotVersion": "5fba50862a95060e",
     "updatedAt": "2026-11-28",
     "latestDrawByGame": {
       "lotto": "2026-11-28",
@@ -27,7 +27,7 @@
       "powerball": "2026-11-25",
       "megaMillions": "2026-11-27",
       "euroMillions": "2026-11-27",
-      "superEnalotto": "2026-11-27",
+      "superEnalotto": "2026-11-28",
       "lottoMax": "2026-11-27",
       "powerballAustralia": "2026-11-26"
     },
@@ -38,7 +38,7 @@
       "powerball": 1438,
       "megaMillions": 172,
       "euroMillions": 1062,
-      "superEnalotto": 4309,
+      "superEnalotto": 4310,
       "lottoMax": 66,
       "powerballAustralia": 450
     },
@@ -82,8 +82,8 @@
       "superEnalotto": {
         "status": "ok",
         "source": "National-Lottery.com / Lottologia",
-        "fetched": 4309,
-        "merged": 4309
+        "fetched": 4310,
+        "merged": 4310
       },
       "lottoMax": {
         "status": "ok",
@@ -13330,6 +13330,28 @@
     ],
     "superEnalotto": [
       {
+        "date": "2026-11-28",
+        "main": [
+          4,
+          29,
+          58,
+          72,
+          76,
+          89
+        ],
+        "bonus": [
+          2
+        ],
+        "jackpot": null,
+        "lotteryId": "superEnalotto",
+        "source": "National-Lottery.com / SuperEnalotto",
+        "sourceUrl": "https://www.national-lottery.com/superenalotto/results/2026-archive",
+        "drawId": null,
+        "superStar": 88,
+        "ruleVersion": "superenalotto-6-90",
+        "ruleEra": "current"
+      },
+      {
         "date": "2026-11-27",
         "main": [
           14,
@@ -14196,10 +14218,10 @@
         "bonus": [
           43
         ],
-        "jackpot": 48.9,
+        "jackpot": null,
         "lotteryId": "superEnalotto",
-        "source": "SuperEnalotto.net",
-        "sourceUrl": "https://www.superenalotto.net/en/results/03-11-2026",
+        "source": "National-Lottery.com / SuperEnalotto",
+        "sourceUrl": "https://www.national-lottery.com/superenalotto/results/2026-archive",
         "drawId": null,
         "superStar": 68,
         "ruleVersion": "superenalotto-6-90",
@@ -15097,67 +15119,6 @@
           }
         ],
         "currency": "EUR"
-      },
-      {
-        "date": "2026-10-08",
-        "main": [
-          29,
-          52,
-          57,
-          60,
-          65,
-          72
-        ],
-        "bonus": [
-          62
-        ],
-        "jackpot": null,
-        "lotteryId": "superEnalotto",
-        "source": "National-Lottery.com / SuperEnalotto",
-        "sourceUrl": "https://www.national-lottery.com/superenalotto/results/2026-archive",
-        "drawId": null,
-        "superStar": 50,
-        "payoutTiers": [
-          {
-            "match": "6",
-            "label": "Match 6",
-            "prizeAmount": 37400000,
-            "winners": 0
-          },
-          {
-            "match": "5+1",
-            "label": "Match 5 + Jolly",
-            "prizeAmount": 518173.27,
-            "winners": 1
-          },
-          {
-            "match": "5+0",
-            "label": "Match 5",
-            "prizeAmount": 55803.28,
-            "winners": 3
-          },
-          {
-            "match": "4",
-            "label": "Match 4",
-            "prizeAmount": 402.88,
-            "winners": 425
-          },
-          {
-            "match": "3",
-            "label": "Match 3",
-            "prizeAmount": 32.98,
-            "winners": 15584
-          },
-          {
-            "match": "2",
-            "label": "Match 2",
-            "prizeAmount": 6.28,
-            "winners": 253874
-          }
-        ],
-        "currency": "EUR",
-        "ruleVersion": "superenalotto-6-90",
-        "ruleEra": "current"
       }
     ],
     "lottoMax": [
