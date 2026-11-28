@@ -106876,6 +106876,52 @@
     ],
     "superEnalotto": [
       {
+        "date": "2026-11-28",
+        "lotteryId": "superEnalotto",
+        "currency": "EUR",
+        "jackpot": 60.5,
+        "payoutTiers": [
+          {
+            "match": "6",
+            "label": "Match 6",
+            "prizeAmount": 60500000,
+            "winners": 0
+          },
+          {
+            "match": "5+1",
+            "label": "Match 5 + Jolly",
+            "prizeAmount": 0,
+            "winners": 0
+          },
+          {
+            "match": "5+0",
+            "label": "Match 5",
+            "prizeAmount": 188265.82,
+            "winners": 1
+          },
+          {
+            "match": "4",
+            "label": "Match 4",
+            "prizeAmount": 573.36,
+            "winners": 481
+          },
+          {
+            "match": "3",
+            "label": "Match 3",
+            "prizeAmount": 33.69,
+            "winners": 19623
+          },
+          {
+            "match": "2",
+            "label": "Match 2",
+            "prizeAmount": 5.5,
+            "winners": 325438
+          }
+        ],
+        "source": "SuperEnalotto.net",
+        "sourceUrl": "https://www.superenalotto.net/en/results/28-11-2026"
+      },
+      {
         "date": "2026-11-27",
         "lotteryId": "superEnalotto",
         "currency": "EUR",
