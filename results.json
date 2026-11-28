@@ -15,8 +15,8 @@
     "powerballAustralia": 10
   },
   "snapshot": {
-    "generatedAt": "2026-11-28T20:04:07.709Z",
-    "sourceFetchedAt": "2026-11-28T20:04:07.709Z",
+    "generatedAt": "2026-11-28T20:34:59.633Z",
+    "sourceFetchedAt": "2026-11-28T20:34:59.633Z",
     "updaterVersion": "update-results-db@2.0",
     "snapshotVersion": "5fba50862a95060e",
     "updatedAt": "2026-11-28",
@@ -13354,7 +13354,7 @@
           {
             "match": "6",
             "label": "Match 6",
-            "prizeAmount": 60500000,
+            "prizeAmount": 60477538.26,
             "winners": 0
           },
           {
