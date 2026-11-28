@@ -8,6 +8,46 @@
   "games": {
     "lotto": [
       {
+        "date": "2026-11-28",
+        "lotteryId": "lotto",
+        "currency": "NOK",
+        "jackpot": 4.8,
+        "payoutTiers": [
+          {
+            "match": "7",
+            "label": "7 rette",
+            "prizeAmount": 4785545,
+            "winners": 3
+          },
+          {
+            "match": "6+1",
+            "label": "6 + 1 rette",
+            "prizeAmount": 135075,
+            "winners": 15
+          },
+          {
+            "match": "6",
+            "label": "6 rette",
+            "prizeAmount": 3285,
+            "winners": 646
+          },
+          {
+            "match": "5",
+            "label": "5 rette",
+            "prizeAmount": 95,
+            "winners": 23183
+          },
+          {
+            "match": "4",
+            "label": "4 rette",
+            "prizeAmount": 45,
+            "winners": 310416
+          }
+        ],
+        "source": "Norsk Tipping",
+        "sourceUrl": "https://www.norsk-tipping.no/lotteri/lotto/resultater"
+      },
+      {
         "date": "2026-11-21",
         "lotteryId": "lotto",
         "currency": "NOK",
