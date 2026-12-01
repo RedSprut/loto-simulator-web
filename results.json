@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "generatedBy": "Lotto Simulator secure public bundle",
   "rulesMode": "recent-free-only",
   "freeRecentDrawsByGame": {
@@ -15,11 +15,11 @@
     "powerballAustralia": 10
   },
   "snapshot": {
-    "generatedAt": "2026-11-30T12:55:27.273Z",
-    "sourceFetchedAt": "2026-11-30T12:55:27.273Z",
+    "generatedAt": "2026-12-01T03:04:07.586Z",
+    "sourceFetchedAt": "2026-12-01T03:04:07.586Z",
     "updaterVersion": "update-results-db@2.0",
-    "snapshotVersion": "b116944821b11cbf",
-    "updatedAt": "2026-11-30",
+    "snapshotVersion": "96c5202dabcdd690",
+    "updatedAt": "2026-12-01",
     "latestDrawByGame": {
       "lotto": "2026-11-28",
       "vikinglotto": "2026-11-25",
@@ -88,7 +88,7 @@
       "lottoMax": {
         "status": "ok",
         "source": "WCLC",
-        "fetched": 1290,
+        "fetched": 199,
         "merged": 66
       },
       "powerballAustralia": {
@@ -15175,11 +15175,11 @@
         "bonus": [
           32
         ],
-        "jackpot": 40,
+        "jackpot": null,
         "lotteryId": "lottoMax",
-        "source": "WCLC",
-        "sourceUrl": "https://www.wclc.com/lotto-max-prize-details.htm?drawNumber=1291",
-        "drawId": 1291,
+        "source": "lottomaxnumbers.com",
+        "sourceUrl": "https://www.lottomaxnumbers.com/numbers/2026",
+        "drawId": null,
         "ruleVersion": "lottomax-7-52",
         "ruleEra": "current",
         "payoutTiers": [
@@ -15254,11 +15254,11 @@
         "bonus": [
           19
         ],
-        "jackpot": 30,
+        "jackpot": null,
         "lotteryId": "lottoMax",
-        "source": "WCLC",
-        "sourceUrl": "https://www.wclc.com/lotto-max-prize-details.htm?drawNumber=1290",
-        "drawId": 1290,
+        "source": "lottomaxnumbers.com",
+        "sourceUrl": "https://www.lottomaxnumbers.com/numbers/2026",
+        "drawId": null,
         "payoutTiers": [
           {
             "match": "7",
@@ -15333,11 +15333,11 @@
         "bonus": [
           41
         ],
-        "jackpot": 25,
+        "jackpot": null,
         "lotteryId": "lottoMax",
-        "source": "WCLC",
-        "sourceUrl": "https://www.wclc.com/lotto-max-prize-details.htm?drawNumber=1289",
-        "drawId": 1289,
+        "source": "lottomaxnumbers.com",
+        "sourceUrl": "https://www.lottomaxnumbers.com/numbers/2026",
+        "drawId": null,
         "ruleVersion": "lottomax-7-52",
         "ruleEra": "current",
         "payoutTiers": [
@@ -15412,11 +15412,11 @@
         "bonus": [
           7
         ],
-        "jackpot": 20,
+        "jackpot": null,
         "lotteryId": "lottoMax",
-        "source": "WCLC",
-        "sourceUrl": "https://www.wclc.com/lotto-max-prize-details.htm?drawNumber=1288",
-        "drawId": 1288,
+        "source": "lottomaxnumbers.com",
+        "sourceUrl": "https://www.lottomaxnumbers.com/numbers/2026",
+        "drawId": null,
         "payoutTiers": [
           {
             "match": "7",
@@ -15491,11 +15491,11 @@
         "bonus": [
           29
         ],
-        "jackpot": 15,
+        "jackpot": null,
         "lotteryId": "lottoMax",
-        "source": "WCLC",
-        "sourceUrl": "https://www.wclc.com/lotto-max-prize-details.htm?drawNumber=1287",
-        "drawId": 1287,
+        "source": "lottomaxnumbers.com",
+        "sourceUrl": "https://www.lottomaxnumbers.com/numbers/2026",
+        "drawId": null,
         "ruleVersion": "lottomax-7-52",
         "ruleEra": "current",
         "payoutTiers": [
@@ -15570,11 +15570,11 @@
         "bonus": [
           17
         ],
-        "jackpot": 10,
+        "jackpot": null,
         "lotteryId": "lottoMax",
-        "source": "WCLC",
-        "sourceUrl": "https://www.wclc.com/lotto-max-prize-details.htm?drawNumber=1286",
-        "drawId": 1286,
+        "source": "lottomaxnumbers.com",
+        "sourceUrl": "https://www.lottomaxnumbers.com/numbers/2026",
+        "drawId": null,
         "ruleVersion": "lottomax-7-52",
         "ruleEra": "current",
         "payoutTiers": [
@@ -15649,11 +15649,11 @@
         "bonus": [
           30
         ],
-        "jackpot": 50,
+        "jackpot": null,
         "lotteryId": "lottoMax",
-        "source": "WCLC",
-        "sourceUrl": "https://www.wclc.com/lotto-max-prize-details.htm?drawNumber=1285",
-        "drawId": 1285,
+        "source": "lottomaxnumbers.com",
+        "sourceUrl": "https://www.lottomaxnumbers.com/numbers/2026",
+        "drawId": null,
         "ruleVersion": "lottomax-7-52",
         "ruleEra": "current",
         "payoutTiers": [
@@ -15728,11 +15728,11 @@
         "bonus": [
           31
         ],
-        "jackpot": 40,
+        "jackpot": null,
         "lotteryId": "lottoMax",
-        "source": "WCLC",
-        "sourceUrl": "https://www.wclc.com/lotto-max-prize-details.htm?drawNumber=1284",
-        "drawId": 1284,
+        "source": "lottomaxnumbers.com",
+        "sourceUrl": "https://www.lottomaxnumbers.com/numbers/2026",
+        "drawId": null,
         "payoutTiers": [
           {
             "match": "7",
