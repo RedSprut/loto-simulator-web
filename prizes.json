@@ -103306,6 +103306,94 @@
     ],
     "euroMillions": [
       {
+        "date": "2026-12-01",
+        "lotteryId": "euroMillions",
+        "currency": "EUR",
+        "jackpot": 68.4,
+        "payoutTiers": [
+          {
+            "match": "5+2",
+            "label": "5+2",
+            "prizeAmount": 68437407,
+            "winners": 0
+          },
+          {
+            "match": "5+1",
+            "label": "5+1",
+            "prizeAmount": 178977,
+            "winners": 3
+          },
+          {
+            "match": "5+0",
+            "label": "5+0",
+            "prizeAmount": 17927,
+            "winners": 7
+          },
+          {
+            "match": "4+2",
+            "label": "4+2",
+            "prizeAmount": 1117,
+            "winners": 35
+          },
+          {
+            "match": "4+1",
+            "label": "4+1",
+            "prizeAmount": 100,
+            "winners": 718
+          },
+          {
+            "match": "3+2",
+            "label": "3+2",
+            "prizeAmount": 65,
+            "winners": 1170
+          },
+          {
+            "match": "4+0",
+            "label": "4+0",
+            "prizeAmount": 27,
+            "winners": 2010
+          },
+          {
+            "match": "2+2",
+            "label": "2+2",
+            "prizeAmount": 17,
+            "winners": 16139
+          },
+          {
+            "match": "3+1",
+            "label": "3+1",
+            "prizeAmount": 9,
+            "winners": 31466
+          },
+          {
+            "match": "3+0",
+            "label": "3+0",
+            "prizeAmount": 7,
+            "winners": 82796
+          },
+          {
+            "match": "1+2",
+            "label": "1+2",
+            "prizeAmount": 8,
+            "winners": 80286
+          },
+          {
+            "match": "2+1",
+            "label": "2+1",
+            "prizeAmount": 5,
+            "winners": 411493
+          },
+          {
+            "match": "2+0",
+            "label": "2+0",
+            "prizeAmount": 3,
+            "winners": 1077194
+          }
+        ],
+        "source": "Lottery.ie",
+        "sourceUrl": "https://www.lottery.ie/results/euromillions/history"
+      },
+      {
         "date": "2026-11-27",
         "lotteryId": "euroMillions",
         "currency": "EUR",
@@ -104541,7 +104629,7 @@
         "date": "2026-10-09",
         "lotteryId": "euroMillions",
         "currency": "EUR",
-        "jackpot": 28.8,
+        "jackpot": null,
         "payoutTiers": [
           {
             "match": "5+2",
@@ -104622,8 +104710,8 @@
             "winners": 968094
           }
         ],
-        "source": "Lottery.ie",
-        "sourceUrl": "https://www.lottery.ie/results/euromillions/history"
+        "source": "Euro-Millions.com",
+        "sourceUrl": "https://www.euro-millions.com/results-history-2026"
       },
       {
         "date": "2026-10-06",
