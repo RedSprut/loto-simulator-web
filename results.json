@@ -15,10 +15,10 @@
     "powerballAustralia": 10
   },
   "snapshot": {
-    "generatedAt": "2026-12-01T12:53:11.880Z",
-    "sourceFetchedAt": "2026-12-01T12:53:11.880Z",
+    "generatedAt": "2026-12-01T19:43:49.914Z",
+    "sourceFetchedAt": "2026-12-01T19:43:49.914Z",
     "updaterVersion": "update-results-db@2.0",
-    "snapshotVersion": "3fcf145a39bf67c1",
+    "snapshotVersion": "e53b4a9b6de1c104",
     "updatedAt": "2026-12-01",
     "latestDrawByGame": {
       "lotto": "2026-11-28",
@@ -27,7 +27,7 @@
       "powerball": "2026-11-30",
       "megaMillions": "2026-11-27",
       "euroMillions": "2026-11-27",
-      "superEnalotto": "2026-11-28",
+      "superEnalotto": "2026-12-01",
       "lottoMax": "2026-11-27",
       "powerballAustralia": "2026-11-26"
     },
@@ -38,7 +38,7 @@
       "powerball": 1440,
       "megaMillions": 172,
       "euroMillions": 1062,
-      "superEnalotto": 4310,
+      "superEnalotto": 4311,
       "lottoMax": 66,
       "powerballAustralia": 450
     },
@@ -82,8 +82,8 @@
       "superEnalotto": {
         "status": "ok",
         "source": "National-Lottery.com / Lottologia",
-        "fetched": 4310,
-        "merged": 4310
+        "fetched": 4311,
+        "merged": 4311
       },
       "lottoMax": {
         "status": "ok",
@@ -13330,6 +13330,28 @@
     ],
     "superEnalotto": [
       {
+        "date": "2026-12-01",
+        "main": [
+          41,
+          49,
+          57,
+          59,
+          80,
+          83
+        ],
+        "bonus": [
+          47
+        ],
+        "jackpot": null,
+        "lotteryId": "superEnalotto",
+        "source": "National-Lottery.com / SuperEnalotto",
+        "sourceUrl": "https://www.national-lottery.com/superenalotto/results/2026-archive",
+        "drawId": null,
+        "superStar": 37,
+        "ruleVersion": "superenalotto-6-90",
+        "ruleEra": "current"
+      },
+      {
         "date": "2026-11-28",
         "main": [
           4,
@@ -14196,10 +14218,10 @@
         "bonus": [
           30
         ],
-        "jackpot": 49.7,
+        "jackpot": null,
         "lotteryId": "superEnalotto",
-        "source": "SuperEnalotto.net",
-        "sourceUrl": "https://www.superenalotto.net/en/results/05-11-2026",
+        "source": "National-Lottery.com / SuperEnalotto",
+        "sourceUrl": "https://www.national-lottery.com/superenalotto/results/2026-archive",
         "drawId": null,
         "superStar": 90,
         "payoutTiers": [
@@ -15097,67 +15119,6 @@
         "currency": "EUR",
         "ruleVersion": "superenalotto-6-90",
         "ruleEra": "current"
-      },
-      {
-        "date": "2026-10-09",
-        "main": [
-          18,
-          35,
-          44,
-          56,
-          76,
-          82
-        ],
-        "bonus": [
-          49
-        ],
-        "jackpot": null,
-        "lotteryId": "superEnalotto",
-        "source": "National-Lottery.com / SuperEnalotto",
-        "sourceUrl": "https://www.national-lottery.com/superenalotto/results/2026-archive",
-        "drawId": null,
-        "superStar": 15,
-        "ruleVersion": "superenalotto-6-90",
-        "ruleEra": "current",
-        "payoutTiers": [
-          {
-            "match": "6",
-            "label": "Match 6",
-            "prizeAmount": 37900000,
-            "winners": 0
-          },
-          {
-            "match": "5+1",
-            "label": "Match 5 + Jolly",
-            "prizeAmount": 0,
-            "winners": 0
-          },
-          {
-            "match": "5+0",
-            "label": "Match 5",
-            "prizeAmount": 67301.97,
-            "winners": 2
-          },
-          {
-            "match": "4",
-            "label": "Match 4",
-            "prizeAmount": 466.05,
-            "winners": 297
-          },
-          {
-            "match": "3",
-            "label": "Match 3",
-            "prizeAmount": 33.78,
-            "winners": 12256
-          },
-          {
-            "match": "2",
-            "label": "Match 2",
-            "prizeAmount": 6.48,
-            "winners": 197587
-          }
-        ],
-        "currency": "EUR"
       }
     ],
     "lottoMax": [
