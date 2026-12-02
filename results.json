@@ -15,14 +15,14 @@
     "powerballAustralia": 10
   },
   "snapshot": {
-    "generatedAt": "2026-12-02T11:19:41.324Z",
-    "sourceFetchedAt": "2026-12-02T11:19:41.324Z",
+    "generatedAt": "2026-12-02T21:47:38.009Z",
+    "sourceFetchedAt": "2026-12-02T21:47:38.009Z",
     "updaterVersion": "update-results-db@2.0",
-    "snapshotVersion": "788c6cc061a618bc",
+    "snapshotVersion": "014d86569ca87da8",
     "updatedAt": "2026-12-02",
     "latestDrawByGame": {
       "lotto": "2026-11-28",
-      "vikinglotto": "2026-11-25",
+      "vikinglotto": "2026-12-02",
       "eurojackpot": "2026-12-01",
       "powerball": "2026-11-30",
       "megaMillions": "2026-12-01",
@@ -33,7 +33,7 @@
     },
     "recordCountByGame": {
       "lotto": 611,
-      "vikinglotto": 286,
+      "vikinglotto": 287,
       "eurojackpot": 490,
       "powerball": 1440,
       "megaMillions": 173,
@@ -52,8 +52,8 @@
       "vikinglotto": {
         "status": "ok",
         "source": "Viking-Lotto.net / Norsk Tipping",
-        "fetched": 771,
-        "merged": 286
+        "fetched": 772,
+        "merged": 287
       },
       "eurojackpot": {
         "status": "ok",
@@ -1788,6 +1788,67 @@
     ],
     "vikinglotto": [
       {
+        "date": "2026-12-02",
+        "main": [
+          6,
+          13,
+          26,
+          35,
+          43,
+          48
+        ],
+        "bonus": [
+          5
+        ],
+        "jackpot": 181.6,
+        "lotteryId": "vikinglotto",
+        "source": "Norsk Tipping",
+        "sourceUrl": "https://www.norsk-tipping.no/lotteri/vikinglotto/resultater",
+        "drawId": 1596,
+        "currency": "NOK",
+        "payoutTiers": [
+          {
+            "match": "6+1",
+            "label": "6+1",
+            "prizeAmount": 0,
+            "winners": 0
+          },
+          {
+            "match": "6+0",
+            "label": "6+0",
+            "prizeAmount": 1446680,
+            "winners": 1
+          },
+          {
+            "match": "5+1",
+            "label": "5+1",
+            "prizeAmount": 53200,
+            "winners": 23
+          },
+          {
+            "match": "5+0",
+            "label": "5+0",
+            "prizeAmount": 5525,
+            "winners": 91
+          },
+          {
+            "match": "4",
+            "label": "4",
+            "prizeAmount": 175,
+            "winners": 6636
+          },
+          {
+            "match": "3",
+            "label": "3",
+            "prizeAmount": 90,
+            "winners": 116333
+          }
+        ],
+        "drawName": "VKL2021-02.12.2026 20:00",
+        "ruleVersion": "viking-1-5",
+        "ruleEra": "current"
+      },
+      {
         "date": "2026-11-25",
         "main": [
           7,
@@ -2638,67 +2699,6 @@
           }
         ],
         "drawName": "VKL2021-26.08.2026 20:00",
-        "ruleVersion": "viking-1-5",
-        "ruleEra": "current"
-      },
-      {
-        "date": "2026-08-19",
-        "main": [
-          7,
-          19,
-          22,
-          26,
-          34,
-          45
-        ],
-        "bonus": [
-          1
-        ],
-        "jackpot": 134.2,
-        "lotteryId": "vikinglotto",
-        "source": "Norsk Tipping",
-        "sourceUrl": "https://www.norsk-tipping.no/lotteri/vikinglotto/resultater",
-        "drawId": 1581,
-        "currency": "NOK",
-        "payoutTiers": [
-          {
-            "match": "6+1",
-            "label": "6+1",
-            "prizeAmount": 0,
-            "winners": 0
-          },
-          {
-            "match": "6+0",
-            "label": "6+0",
-            "prizeAmount": 1378330,
-            "winners": 2
-          },
-          {
-            "match": "5+1",
-            "label": "5+1",
-            "prizeAmount": 48360,
-            "winners": 24
-          },
-          {
-            "match": "5+0",
-            "label": "5+0",
-            "prizeAmount": 4865,
-            "winners": 98
-          },
-          {
-            "match": "4",
-            "label": "4",
-            "prizeAmount": 155,
-            "winners": 6954
-          },
-          {
-            "match": "3",
-            "label": "3",
-            "prizeAmount": 80,
-            "winners": 120854
-          }
-        ],
-        "drawName": "VKL2021-19.08.2026 20:00",
         "ruleVersion": "viking-1-5",
         "ruleEra": "current"
       }

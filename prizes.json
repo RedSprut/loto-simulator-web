@@ -31484,6 +31484,52 @@
     ],
     "vikinglotto": [
       {
+        "date": "2026-12-02",
+        "lotteryId": "vikinglotto",
+        "currency": "NOK",
+        "jackpot": 181.6,
+        "payoutTiers": [
+          {
+            "match": "6+1",
+            "label": "6+1",
+            "prizeAmount": 0,
+            "winners": 0
+          },
+          {
+            "match": "6+0",
+            "label": "6+0",
+            "prizeAmount": 1446680,
+            "winners": 1
+          },
+          {
+            "match": "5+1",
+            "label": "5+1",
+            "prizeAmount": 53200,
+            "winners": 23
+          },
+          {
+            "match": "5+0",
+            "label": "5+0",
+            "prizeAmount": 5525,
+            "winners": 91
+          },
+          {
+            "match": "4",
+            "label": "4",
+            "prizeAmount": 175,
+            "winners": 6636
+          },
+          {
+            "match": "3",
+            "label": "3",
+            "prizeAmount": 90,
+            "winners": 116333
+          }
+        ],
+        "source": "Norsk Tipping",
+        "sourceUrl": "https://www.norsk-tipping.no/lotteri/vikinglotto/resultater"
+      },
+      {
         "date": "2026-11-25",
         "lotteryId": "vikinglotto",
         "currency": "NOK",
