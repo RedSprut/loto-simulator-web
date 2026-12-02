@@ -15,10 +15,10 @@
     "powerballAustralia": 10
   },
   "snapshot": {
-    "generatedAt": "2026-12-02T05:25:37.118Z",
-    "sourceFetchedAt": "2026-12-02T05:25:37.118Z",
+    "generatedAt": "2026-12-02T05:56:04.260Z",
+    "sourceFetchedAt": "2026-12-02T05:56:04.260Z",
     "updaterVersion": "update-results-db@2.0",
-    "snapshotVersion": "ab23b31011ed7a79",
+    "snapshotVersion": "0202b517f396978d",
     "updatedAt": "2026-12-02",
     "latestDrawByGame": {
       "lotto": "2026-11-28",
@@ -28,7 +28,7 @@
       "megaMillions": "2026-11-27",
       "euroMillions": "2026-12-01",
       "superEnalotto": "2026-12-01",
-      "lottoMax": "2026-11-27",
+      "lottoMax": "2026-12-01",
       "powerballAustralia": "2026-11-26"
     },
     "recordCountByGame": {
@@ -39,7 +39,7 @@
       "megaMillions": 172,
       "euroMillions": 1063,
       "superEnalotto": 4311,
-      "lottoMax": 66,
+      "lottoMax": 67,
       "powerballAustralia": 450
     },
     "sourceStatusByGame": {
@@ -88,8 +88,8 @@
       "lottoMax": {
         "status": "ok",
         "source": "WCLC",
-        "fetched": 199,
-        "merged": 66
+        "fetched": 200,
+        "merged": 67
       },
       "powerballAustralia": {
         "status": "ok",
@@ -15243,6 +15243,28 @@
     ],
     "lottoMax": [
       {
+        "date": "2026-12-01",
+        "main": [
+          11,
+          19,
+          21,
+          25,
+          28,
+          32,
+          49
+        ],
+        "bonus": [
+          18
+        ],
+        "jackpot": null,
+        "lotteryId": "lottoMax",
+        "source": "lottomaxnumbers.com",
+        "sourceUrl": "https://www.lottomaxnumbers.com/numbers/2026",
+        "drawId": null,
+        "ruleVersion": "lottomax-7-52",
+        "ruleEra": "current"
+      },
+      {
         "date": "2026-11-27",
         "main": [
           5,
@@ -15794,85 +15816,6 @@
           }
         ],
         "currency": "CAD"
-      },
-      {
-        "date": "2026-11-03",
-        "main": [
-          5,
-          7,
-          16,
-          23,
-          28,
-          30,
-          47
-        ],
-        "bonus": [
-          31
-        ],
-        "jackpot": null,
-        "lotteryId": "lottoMax",
-        "source": "lottomaxnumbers.com",
-        "sourceUrl": "https://www.lottomaxnumbers.com/numbers/2026",
-        "drawId": null,
-        "payoutTiers": [
-          {
-            "match": "7",
-            "label": "7 of 7",
-            "prizeAmount": null,
-            "winners": 0
-          },
-          {
-            "match": "6+1",
-            "label": "6 of 7 + Bonus",
-            "prizeAmount": 47072.8,
-            "winners": 3
-          },
-          {
-            "match": "6+0",
-            "label": "6 of 7",
-            "prizeAmount": 4232.1,
-            "winners": 34
-          },
-          {
-            "match": "5+1",
-            "label": "5 of 7 + Bonus",
-            "prizeAmount": 713.8,
-            "winners": 131
-          },
-          {
-            "match": "5+0",
-            "label": "5 of 7",
-            "prizeAmount": 78.8,
-            "winners": 2663
-          },
-          {
-            "match": "4+1",
-            "label": "4 of 7 + Bonus",
-            "prizeAmount": 39.1,
-            "winners": 4468
-          },
-          {
-            "match": "4+0",
-            "label": "4 of 7",
-            "prizeAmount": 20,
-            "winners": 61788
-          },
-          {
-            "match": "3+1",
-            "label": "3 of 7 + Bonus",
-            "prizeAmount": 20,
-            "winners": 60394
-          },
-          {
-            "match": "3+0",
-            "label": "3 of 7",
-            "prizeAmount": null,
-            "winners": 619323
-          }
-        ],
-        "currency": "CAD",
-        "ruleVersion": "lottomax-7-52",
-        "ruleEra": "current"
       }
     ],
     "powerballAustralia": [
