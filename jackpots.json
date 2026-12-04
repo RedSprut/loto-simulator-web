@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-04T19:46:27.213Z",
+  "updated": "2026-12-04T19:56:29.416Z",
   "values": {
     "lotto": {
       "amount": "14",
@@ -12,8 +12,8 @@
       "lastDrawDate": "2026-11-28",
       "expectedLastDraw": "2026-11-28",
       "nextDrawDate": "2026-12-05",
-      "updatedAt": "2026-12-04T19:46:27.213Z",
-      "sourceUpdatedAt": "2026-12-04T19:46:27.213Z",
+      "updatedAt": "2026-12-04T19:56:29.416Z",
+      "sourceUpdatedAt": "2026-12-04T19:56:29.416Z",
       "sourceNextDraw": null,
       "status": "fresh",
       "synced": true,
@@ -36,8 +36,8 @@
       "lastDrawDate": "2026-12-02",
       "expectedLastDraw": "2026-12-02",
       "nextDrawDate": "2026-12-09",
-      "updatedAt": "2026-12-04T19:46:27.213Z",
-      "sourceUpdatedAt": "2026-12-04T19:46:27.213Z",
+      "updatedAt": "2026-12-04T19:56:29.416Z",
+      "sourceUpdatedAt": "2026-12-04T19:56:29.416Z",
       "sourceNextDraw": null,
       "status": "fresh",
       "synced": true,
@@ -64,7 +64,7 @@
       "lastDrawDate": "2026-12-01",
       "expectedLastDraw": "2026-12-01",
       "nextDrawDate": "2026-12-04",
-      "updatedAt": "2026-12-04T19:46:27.213Z",
+      "updatedAt": "2026-12-04T19:56:29.416Z",
       "status": "fresh",
       "synced": true,
       "sourceAttempts": [
@@ -85,8 +85,8 @@
       "lastDrawDate": "2026-12-02",
       "expectedLastDraw": "2026-12-02",
       "nextDrawDate": "2026-12-05",
-      "updatedAt": "2026-12-04T19:46:27.213Z",
-      "sourceUpdatedAt": "2026-12-04T19:46:27.213Z",
+      "updatedAt": "2026-12-04T19:56:29.416Z",
+      "sourceUpdatedAt": "2026-12-04T19:56:29.416Z",
       "sourceNextDraw": null,
       "status": "fresh",
       "synced": true,
@@ -102,8 +102,8 @@
       "lastDrawDate": "2026-12-01",
       "expectedLastDraw": "2026-12-01",
       "nextDrawDate": "2026-12-04",
-      "updatedAt": "2026-12-04T19:46:27.213Z",
-      "sourceUpdatedAt": "2026-12-04T19:46:27.213Z",
+      "updatedAt": "2026-12-04T19:56:29.416Z",
+      "sourceUpdatedAt": "2026-12-04T19:56:29.416Z",
       "sourceNextDraw": null,
       "status": "fresh",
       "synced": true,
@@ -124,7 +124,7 @@
       "lastDrawDate": "2026-12-01",
       "expectedLastDraw": "2026-12-01",
       "nextDrawDate": "2026-12-04",
-      "updatedAt": "2026-12-04T19:46:27.213Z",
+      "updatedAt": "2026-12-04T19:56:29.416Z",
       "status": "fresh",
       "synced": true,
       "sourceAttempts": [
@@ -137,15 +137,23 @@
       "lastAttemptError": "stale amount rejected: source next-draw 2026-12-08 != computed 2026-12-04"
     },
     "superenalotto": {
-      "currency": "EUR",
+      "amount": "63.6",
+      "prefix": "€",
+      "sub": "MILLION",
       "cur": "EUR",
+      "currency": "EUR",
+      "display": "€63.6 MILLION",
       "lastDrawDate": "2026-12-04",
       "expectedLastDraw": "2026-12-04",
       "nextDrawDate": "2026-12-05",
-      "updatedAt": "2026-12-04T19:46:27.213Z",
-      "status": "updating",
+      "updatedAt": "2026-12-04T19:56:29.416Z",
+      "sourceUpdatedAt": "2026-12-04T19:56:29.416Z",
+      "sourceNextDraw": "2026-12-05",
+      "status": "fresh",
       "synced": true,
-      "source": null,
+      "source": "superenalotto.net",
+      "sourceUrl": "https://www.superenalotto.net/",
+      "extractedText": "jackpot di sabato vale circa 63,6 milioni di Euro",
       "sourceAttempts": [
         {
           "source": "superenalotto.it risultati",
@@ -185,31 +193,8 @@
         },
         {
           "source": "superenalotto.net",
-          "ok": false,
+          "ok": true,
           "sourceUrl": "https://www.superenalotto.net/"
-        },
-        {
-          "source": "sisal.it ultima estrazione",
-          "ok": false,
-          "sourceUrl": "https://www.sisal.it/superenalotto/ultima-estrazione",
-          "error": "HTTP 403"
-        },
-        {
-          "source": "sisal.it estrazioni",
-          "ok": false,
-          "sourceUrl": "https://www.sisal.it/estrazioni/superenalotto",
-          "error": "HTTP 403"
-        },
-        {
-          "source": "sisal.it news",
-          "ok": false,
-          "sourceUrl": "https://www.sisal.it/news/superenalotto",
-          "error": "HTTP 403"
-        },
-        {
-          "source": "official backend",
-          "ok": false,
-          "sourceUrl": "https://lhwalikpbcaridxtstcp.supabase.co/functions/v1/jackpot-superenalotto?k=REDACTED&last=2026-12-04&next=2026-12-05"
         }
       ]
     },
@@ -219,7 +204,7 @@
       "lastDrawDate": "2026-12-01",
       "expectedLastDraw": "2026-12-01",
       "nextDrawDate": "2026-12-04",
-      "updatedAt": "2026-12-04T19:46:27.213Z",
+      "updatedAt": "2026-12-04T19:56:29.416Z",
       "status": "unavailable",
       "synced": true,
       "source": null,
@@ -262,8 +247,8 @@
       "lastDrawDate": "2026-12-03",
       "expectedLastDraw": "2026-12-03",
       "nextDrawDate": "2026-12-10",
-      "updatedAt": "2026-12-04T19:46:27.213Z",
-      "sourceUpdatedAt": "2026-12-04T19:46:27.213Z",
+      "updatedAt": "2026-12-04T19:56:29.416Z",
+      "sourceUpdatedAt": "2026-12-04T19:56:29.416Z",
       "sourceNextDraw": null,
       "status": "fresh",
       "synced": true,
