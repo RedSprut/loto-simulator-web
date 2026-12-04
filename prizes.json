@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "generatedBy": "scripts/update-results-db.mjs --prizes-out",
   "purpose": "public-prize-and-winner-statistics",
   "containsHistoricalWinningNumbers": false,
@@ -107347,6 +107347,52 @@
       }
     ],
     "superEnalotto": [
+      {
+        "date": "2026-12-03",
+        "lotteryId": "superEnalotto",
+        "currency": "EUR",
+        "jackpot": 62.1,
+        "payoutTiers": [
+          {
+            "match": "6",
+            "label": "Match 6",
+            "prizeAmount": 62093018.96,
+            "winners": 0
+          },
+          {
+            "match": "5+1",
+            "label": "Match 5 + Jolly",
+            "prizeAmount": 0,
+            "winners": 0
+          },
+          {
+            "match": "5+0",
+            "label": "Match 5",
+            "prizeAmount": 55820.23,
+            "winners": 3
+          },
+          {
+            "match": "4",
+            "label": "Match 4",
+            "prizeAmount": 231.99,
+            "winners": 734
+          },
+          {
+            "match": "3",
+            "label": "Match 3",
+            "prizeAmount": 19.57,
+            "winners": 26222
+          },
+          {
+            "match": "2",
+            "label": "Match 2",
+            "prizeAmount": 5,
+            "winners": 375626
+          }
+        ],
+        "source": "SuperEnalotto.net",
+        "sourceUrl": "https://www.superenalotto.net/en/results/03-12-2026"
+      },
       {
         "date": "2026-12-01",
         "lotteryId": "superEnalotto",

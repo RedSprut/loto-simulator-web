@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "generatedBy": "Lotto Simulator secure public bundle",
   "rulesMode": "recent-free-only",
   "freeRecentDrawsByGame": {
@@ -15,11 +15,11 @@
     "powerballAustralia": 10
   },
   "snapshot": {
-    "generatedAt": "2026-12-03T20:42:43.897Z",
-    "sourceFetchedAt": "2026-12-03T20:42:43.897Z",
+    "generatedAt": "2026-12-04T14:37:30.901Z",
+    "sourceFetchedAt": "2026-12-04T14:37:30.901Z",
     "updaterVersion": "update-results-db@2.0",
-    "snapshotVersion": "6b245dfb617b85f0",
-    "updatedAt": "2026-12-03",
+    "snapshotVersion": "d1b9b3c06b42b0fa",
+    "updatedAt": "2026-12-04",
     "latestDrawByGame": {
       "lotto": "2026-11-28",
       "vikinglotto": "2026-12-02",
@@ -13423,14 +13423,53 @@
         "bonus": [
           85
         ],
-        "jackpot": null,
+        "jackpot": 62.1,
         "lotteryId": "superEnalotto",
-        "source": "National-Lottery.com / SuperEnalotto",
-        "sourceUrl": "https://www.national-lottery.com/superenalotto/results/2026-archive",
+        "source": "SuperEnalotto.net",
+        "sourceUrl": "https://www.superenalotto.net/en/results/03-12-2026",
         "drawId": null,
         "superStar": 52,
         "ruleVersion": "superenalotto-6-90",
-        "ruleEra": "current"
+        "ruleEra": "current",
+        "payoutTiers": [
+          {
+            "match": "6",
+            "label": "Match 6",
+            "prizeAmount": 62093018.96,
+            "winners": 0
+          },
+          {
+            "match": "5+1",
+            "label": "Match 5 + Jolly",
+            "prizeAmount": 0,
+            "winners": 0
+          },
+          {
+            "match": "5+0",
+            "label": "Match 5",
+            "prizeAmount": 55820.23,
+            "winners": 3
+          },
+          {
+            "match": "4",
+            "label": "Match 4",
+            "prizeAmount": 231.99,
+            "winners": 734
+          },
+          {
+            "match": "3",
+            "label": "Match 3",
+            "prizeAmount": 19.57,
+            "winners": 26222
+          },
+          {
+            "match": "2",
+            "label": "Match 2",
+            "prizeAmount": 5,
+            "winners": 375626
+          }
+        ],
+        "currency": "EUR"
       },
       {
         "date": "2026-12-01",
