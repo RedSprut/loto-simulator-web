@@ -44728,6 +44728,88 @@
     ],
     "eurojackpot": [
       {
+        "date": "2026-12-08",
+        "lotteryId": "eurojackpot",
+        "currency": "NOK",
+        "jackpot": 331.6,
+        "payoutTiers": [
+          {
+            "match": "5+2",
+            "label": "5+2",
+            "prizeAmount": 0,
+            "winners": 0
+          },
+          {
+            "match": "5+1",
+            "label": "5+1",
+            "prizeAmount": 14922135,
+            "winners": 1
+          },
+          {
+            "match": "5+0",
+            "label": "5+0",
+            "prizeAmount": 1683075,
+            "winners": 5
+          },
+          {
+            "match": "4+2",
+            "label": "4+2",
+            "prizeAmount": 43375,
+            "winners": 32
+          },
+          {
+            "match": "4+1",
+            "label": "4+1",
+            "prizeAmount": 2935,
+            "winners": 591
+          },
+          {
+            "match": "3+2",
+            "label": "3+2",
+            "prizeAmount": 1535,
+            "winners": 1241
+          },
+          {
+            "match": "4+0",
+            "label": "4+0",
+            "prizeAmount": 1265,
+            "winners": 1093
+          },
+          {
+            "match": "2+2",
+            "label": "2+2",
+            "prizeAmount": 235,
+            "winners": 18595
+          },
+          {
+            "match": "3+1",
+            "label": "3+1",
+            "prizeAmount": 175,
+            "winners": 27845
+          },
+          {
+            "match": "3+0",
+            "label": "3+0",
+            "prizeAmount": 175,
+            "winners": 52225
+          },
+          {
+            "match": "1+2",
+            "label": "1+2",
+            "prizeAmount": 120,
+            "winners": 94288
+          },
+          {
+            "match": "2+1",
+            "label": "2+1",
+            "prizeAmount": 90,
+            "winners": 379729
+          }
+        ],
+        "source": "Norsk Tipping",
+        "sourceUrl": "https://www.norsk-tipping.no/lotteri/eurojackpot/resultater"
+      },
+      {
         "date": "2026-12-04",
         "lotteryId": "eurojackpot",
         "currency": "NOK",
