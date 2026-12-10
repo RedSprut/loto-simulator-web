@@ -15,8 +15,8 @@
     "powerballAustralia": 10
   },
   "snapshot": {
-    "generatedAt": "2026-12-10T19:49:46.375Z",
-    "sourceFetchedAt": "2026-12-10T19:49:46.375Z",
+    "generatedAt": "2026-12-10T20:10:36.773Z",
+    "sourceFetchedAt": "2026-12-10T20:10:36.773Z",
     "updaterVersion": "update-results-db@2.0",
     "snapshotVersion": "405e0ea33ba4ff6e",
     "updatedAt": "2026-12-10",
@@ -13585,14 +13585,53 @@
         "bonus": [
           53
         ],
-        "jackpot": null,
+        "jackpot": 64.6,
         "lotteryId": "superEnalotto",
-        "source": "National-Lottery.com / SuperEnalotto",
-        "sourceUrl": "https://www.national-lottery.com/superenalotto/results/2026-archive",
+        "source": "SuperEnalotto.net",
+        "sourceUrl": "https://www.superenalotto.net/en/results/10-12-2026",
         "drawId": null,
         "superStar": 55,
         "ruleVersion": "superenalotto-6-90",
-        "ruleEra": "current"
+        "ruleEra": "current",
+        "payoutTiers": [
+          {
+            "match": "6",
+            "label": "Match 6",
+            "prizeAmount": 64570551.45,
+            "winners": 0
+          },
+          {
+            "match": "5+1",
+            "label": "Match 5 + Jolly",
+            "prizeAmount": 0,
+            "winners": 0
+          },
+          {
+            "match": "5+0",
+            "label": "Match 5",
+            "prizeAmount": 98782.58,
+            "winners": 2
+          },
+          {
+            "match": "4",
+            "label": "Match 4",
+            "prizeAmount": 391.37,
+            "winners": 512
+          },
+          {
+            "match": "3",
+            "label": "Match 3",
+            "prizeAmount": 28.52,
+            "winners": 21209
+          },
+          {
+            "match": "2",
+            "label": "Match 2",
+            "prizeAmount": 5.44,
+            "winners": 345406
+          }
+        ],
+        "currency": "EUR"
       },
       {
         "date": "2026-12-05",
