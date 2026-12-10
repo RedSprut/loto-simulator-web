@@ -15,10 +15,10 @@
     "powerballAustralia": 10
   },
   "snapshot": {
-    "generatedAt": "2026-12-10T08:37:56.408Z",
-    "sourceFetchedAt": "2026-12-10T08:37:56.408Z",
+    "generatedAt": "2026-12-10T11:09:16.368Z",
+    "sourceFetchedAt": "2026-12-10T11:09:16.368Z",
     "updaterVersion": "update-results-db@2.0",
-    "snapshotVersion": "99c2163403737b15",
+    "snapshotVersion": "5e0e2f2c37ff497e",
     "updatedAt": "2026-12-10",
     "latestDrawByGame": {
       "lotto": "2026-12-05",
@@ -29,7 +29,7 @@
       "euroMillions": "2026-12-08",
       "superEnalotto": "2026-12-05",
       "lottoMax": "2026-12-08",
-      "powerballAustralia": "2026-12-03"
+      "powerballAustralia": "2026-12-10"
     },
     "recordCountByGame": {
       "lotto": 612,
@@ -40,7 +40,7 @@
       "euroMillions": 1065,
       "superEnalotto": 4314,
       "lottoMax": 69,
-      "powerballAustralia": 451
+      "powerballAustralia": 452
     },
     "sourceStatusByGame": {
       "lotto": {
@@ -94,8 +94,8 @@
       "powerballAustralia": {
         "status": "ok",
         "source": "Australia National Lottery / The Lott",
-        "fetched": 1594,
-        "merged": 451
+        "fetched": 1595,
+        "merged": 452
       }
     },
     "validationStatus": "ok"
@@ -15868,6 +15868,87 @@
     ],
     "powerballAustralia": [
       {
+        "date": "2026-12-10",
+        "main": [
+          4,
+          8,
+          12,
+          23,
+          31,
+          32,
+          35
+        ],
+        "bonus": [
+          8
+        ],
+        "jackpot": 10,
+        "lotteryId": "powerballAustralia",
+        "source": "The Lott",
+        "sourceUrl": "https://www.thelott.com/powerball/results",
+        "drawId": 1595,
+        "currency": "AUD",
+        "payoutTiers": [
+          {
+            "match": "7+1",
+            "label": "Division 1",
+            "prizeAmount": 0,
+            "winners": 0
+          },
+          {
+            "match": "7+0",
+            "label": "Division 2",
+            "prizeAmount": 0,
+            "winners": 0
+          },
+          {
+            "match": "6+1",
+            "label": "Division 3",
+            "prizeAmount": 25477.15,
+            "winners": 39
+          },
+          {
+            "match": "6+0",
+            "label": "Division 4",
+            "prizeAmount": 684.65,
+            "winners": 700
+          },
+          {
+            "match": "5+1",
+            "label": "Division 5",
+            "prizeAmount": 202.55,
+            "winners": 1789
+          },
+          {
+            "match": "4+1",
+            "label": "Division 6",
+            "prizeAmount": 88.8,
+            "winners": 25405
+          },
+          {
+            "match": "5+0",
+            "label": "Division 7",
+            "prizeAmount": 56.25,
+            "winners": 31164
+          },
+          {
+            "match": "3+1",
+            "label": "Division 8",
+            "prizeAmount": 23.6,
+            "winners": 158393
+          },
+          {
+            "match": "2+1",
+            "label": "Division 9",
+            "prizeAmount": 14.1,
+            "winners": 456657
+          }
+        ],
+        "jackpotRolledOver": true,
+        "jackpotRolledOverTo": 1596,
+        "ruleVersion": "powerballau-7-35",
+        "ruleEra": "current"
+      },
+      {
         "date": "2026-12-03",
         "main": [
           1,
@@ -16591,87 +16672,6 @@
         "ruleEra": "current",
         "jackpotRolledOver": true,
         "jackpotRolledOverTo": 1587
-      },
-      {
-        "date": "2026-10-01",
-        "main": [
-          2,
-          3,
-          6,
-          10,
-          11,
-          16,
-          24
-        ],
-        "bonus": [
-          14
-        ],
-        "jackpot": 40,
-        "lotteryId": "powerballAustralia",
-        "source": "The Lott",
-        "sourceUrl": "https://www.thelott.com/powerball/results",
-        "drawId": 1585,
-        "currency": "AUD",
-        "payoutTiers": [
-          {
-            "match": "7+1",
-            "label": "Division 1",
-            "prizeAmount": 0,
-            "winners": 0
-          },
-          {
-            "match": "7+0",
-            "label": "Division 2",
-            "prizeAmount": 73060.7,
-            "winners": 10
-          },
-          {
-            "match": "6+1",
-            "label": "Division 3",
-            "prizeAmount": 11585.2,
-            "winners": 78
-          },
-          {
-            "match": "6+0",
-            "label": "Division 4",
-            "prizeAmount": 517.6,
-            "winners": 1523
-          },
-          {
-            "match": "5+1",
-            "label": "Division 5",
-            "prizeAmount": 207.45,
-            "winners": 2873
-          },
-          {
-            "match": "4+1",
-            "label": "Division 6",
-            "prizeAmount": 88.85,
-            "winners": 41764
-          },
-          {
-            "match": "5+0",
-            "label": "Division 7",
-            "prizeAmount": 50.75,
-            "winners": 56809
-          },
-          {
-            "match": "3+1",
-            "label": "Division 8",
-            "prizeAmount": 23.7,
-            "winners": 259554
-          },
-          {
-            "match": "2+1",
-            "label": "Division 9",
-            "prizeAmount": 14.35,
-            "winners": 737446
-          }
-        ],
-        "ruleVersion": "powerballau-7-35",
-        "ruleEra": "current",
-        "jackpotRolledOver": true,
-        "jackpotRolledOverTo": 1586
       }
     ]
   }
