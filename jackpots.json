@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-11T12:49:30.561Z",
+  "updated": "2026-12-11T19:38:03.292Z",
   "values": {
     "lotto": {
       "amount": "14",
@@ -12,8 +12,8 @@
       "lastDrawDate": "2026-12-05",
       "expectedLastDraw": "2026-12-05",
       "nextDrawDate": "2026-12-12",
-      "updatedAt": "2026-12-11T12:49:30.561Z",
-      "sourceUpdatedAt": "2026-12-11T12:49:30.561Z",
+      "updatedAt": "2026-12-11T19:38:03.292Z",
+      "sourceUpdatedAt": "2026-12-11T19:38:03.292Z",
       "sourceNextDraw": null,
       "status": "fresh",
       "synced": true,
@@ -36,8 +36,8 @@
       "lastDrawDate": "2026-12-09",
       "expectedLastDraw": "2026-12-09",
       "nextDrawDate": "2026-12-16",
-      "updatedAt": "2026-12-11T12:49:30.561Z",
-      "sourceUpdatedAt": "2026-12-11T12:49:30.561Z",
+      "updatedAt": "2026-12-11T19:38:03.292Z",
+      "sourceUpdatedAt": "2026-12-11T19:38:03.292Z",
       "sourceNextDraw": null,
       "status": "fresh",
       "synced": true,
@@ -54,22 +54,23 @@
       "amount": "331",
       "prefix": "Ca. ",
       "sub": "MILLIONER NOK",
+      "display": "Ca. 331 MILLIONER NOK",
+      "source": "norsk-tipping.no",
+      "sourceUpdatedAt": "2026-12-11T12:49:30.561Z",
+      "lastVerifiedAt": "2026-12-11T12:49:30.561Z",
+      "carriedForward": true,
       "cur": "NOK",
       "currency": "NOK",
-      "display": "Ca. 331 MILLIONER NOK",
       "lastDrawDate": "2026-12-08",
       "expectedLastDraw": "2026-12-08",
       "nextDrawDate": "2026-12-11",
-      "updatedAt": "2026-12-11T12:49:30.561Z",
-      "sourceUpdatedAt": "2026-12-11T12:49:30.561Z",
-      "sourceNextDraw": null,
+      "updatedAt": "2026-12-11T19:38:03.292Z",
       "status": "fresh",
       "synced": true,
-      "source": "norsk-tipping.no",
       "sourceAttempts": [
         {
           "source": "norsk-tipping.no",
-          "ok": true,
+          "ok": false,
           "sourceUrl": "https://www.norsk-tipping.no/lotteri/eurojackpot"
         }
       ]
@@ -84,8 +85,8 @@
       "lastDrawDate": "2026-12-09",
       "expectedLastDraw": "2026-12-09",
       "nextDrawDate": "2026-12-12",
-      "updatedAt": "2026-12-11T12:49:30.561Z",
-      "sourceUpdatedAt": "2026-12-11T12:49:30.561Z",
+      "updatedAt": "2026-12-11T19:38:03.292Z",
+      "sourceUpdatedAt": "2026-12-11T19:38:03.292Z",
       "sourceNextDraw": null,
       "status": "fresh",
       "synced": true,
@@ -101,8 +102,8 @@
       "lastDrawDate": "2026-12-08",
       "expectedLastDraw": "2026-12-08",
       "nextDrawDate": "2026-12-11",
-      "updatedAt": "2026-12-11T12:49:30.561Z",
-      "sourceUpdatedAt": "2026-12-11T12:49:30.561Z",
+      "updatedAt": "2026-12-11T19:38:03.292Z",
+      "sourceUpdatedAt": "2026-12-11T19:38:03.292Z",
       "sourceNextDraw": null,
       "status": "fresh",
       "synced": true,
@@ -112,42 +113,44 @@
       "amount": "157",
       "prefix": "€",
       "sub": "MILLION",
+      "display": "€157 MILLION",
+      "source": "fdj.fr",
+      "sourceNextDraw": "2026-12-11",
+      "sourceUpdatedAt": "2026-12-11T12:49:30.561Z",
+      "lastVerifiedAt": "2026-12-11T12:49:30.561Z",
+      "carriedForward": true,
       "cur": "EUR",
       "currency": "EUR",
-      "display": "€157 MILLION",
       "lastDrawDate": "2026-12-08",
       "expectedLastDraw": "2026-12-08",
       "nextDrawDate": "2026-12-11",
-      "updatedAt": "2026-12-11T12:49:30.561Z",
-      "sourceUpdatedAt": "2026-12-11T12:49:30.561Z",
-      "sourceNextDraw": "2026-12-11",
+      "updatedAt": "2026-12-11T19:38:03.292Z",
       "status": "fresh",
       "synced": true,
-      "source": "fdj.fr"
+      "sourceAttempts": [
+        {
+          "source": "euromillions",
+          "ok": false,
+          "error": "stale amount rejected: source next-draw 2026-12-15 != computed 2026-12-11"
+        }
+      ],
+      "lastAttemptError": "stale amount rejected: source next-draw 2026-12-15 != computed 2026-12-11"
     },
     "superenalotto": {
-      "amount": "65.3",
-      "prefix": "€",
-      "sub": "MILLION",
-      "cur": "EUR",
       "currency": "EUR",
-      "display": "€65.3 MILLION",
-      "lastDrawDate": "2026-12-10",
-      "expectedLastDraw": "2026-12-10",
-      "nextDrawDate": "2026-12-11",
-      "updatedAt": "2026-12-11T12:49:30.561Z",
-      "sourceUpdatedAt": "2026-12-11T12:49:30.561Z",
-      "sourceNextDraw": "2026-12-11",
-      "status": "fresh",
+      "cur": "EUR",
+      "lastDrawDate": "2026-12-11",
+      "expectedLastDraw": "2026-12-11",
+      "nextDrawDate": "2026-12-12",
+      "updatedAt": "2026-12-11T19:38:03.292Z",
+      "status": "updating",
       "synced": true,
-      "source": "superenalotto.net",
-      "sourceUrl": "https://www.superenalotto.net/",
-      "extractedText": "jackpot di stasera vale circa 65,3 milioni di Euro",
+      "source": null,
       "sourceAttempts": [
         {
           "source": "superenalotto.it risultati",
           "ok": false,
-          "sourceUrl": "https://www.superenalotto.it/news/risultati/2026/estrazione-superenalotto-10-dicembre-2026",
+          "sourceUrl": "https://www.superenalotto.it/news/risultati/2026/estrazione-superenalotto-11-dicembre-2026",
           "error": "HTTP 403"
         },
         {
@@ -182,8 +185,31 @@
         },
         {
           "source": "superenalotto.net",
-          "ok": true,
+          "ok": false,
           "sourceUrl": "https://www.superenalotto.net/"
+        },
+        {
+          "source": "sisal.it ultima estrazione",
+          "ok": false,
+          "sourceUrl": "https://www.sisal.it/superenalotto/ultima-estrazione",
+          "error": "HTTP 403"
+        },
+        {
+          "source": "sisal.it estrazioni",
+          "ok": false,
+          "sourceUrl": "https://www.sisal.it/estrazioni/superenalotto",
+          "error": "HTTP 403"
+        },
+        {
+          "source": "sisal.it news",
+          "ok": false,
+          "sourceUrl": "https://www.sisal.it/news/superenalotto",
+          "error": "HTTP 403"
+        },
+        {
+          "source": "official backend",
+          "ok": false,
+          "sourceUrl": "https://lhwalikpbcaridxtstcp.supabase.co/functions/v1/jackpot-superenalotto?k=REDACTED&last=2026-12-11&next=2026-12-12"
         }
       ]
     },
@@ -193,7 +219,7 @@
       "lastDrawDate": "2026-12-08",
       "expectedLastDraw": "2026-12-08",
       "nextDrawDate": "2026-12-11",
-      "updatedAt": "2026-12-11T12:49:30.561Z",
+      "updatedAt": "2026-12-11T19:38:03.292Z",
       "status": "unavailable",
       "synced": true,
       "source": null,
@@ -236,8 +262,8 @@
       "lastDrawDate": "2026-12-10",
       "expectedLastDraw": "2026-12-10",
       "nextDrawDate": "2026-12-17",
-      "updatedAt": "2026-12-11T12:49:30.561Z",
-      "sourceUpdatedAt": "2026-12-11T12:49:30.561Z",
+      "updatedAt": "2026-12-11T19:38:03.292Z",
+      "sourceUpdatedAt": "2026-12-11T19:38:03.292Z",
       "sourceNextDraw": null,
       "status": "fresh",
       "synced": true,

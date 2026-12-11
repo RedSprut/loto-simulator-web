@@ -108741,7 +108741,7 @@
         "date": "2026-11-13",
         "lotteryId": "superEnalotto",
         "currency": "EUR",
-        "jackpot": 53.4,
+        "jackpot": null,
         "payoutTiers": [
           {
             "match": "6",
@@ -108780,8 +108780,8 @@
             "winners": 233929
           }
         ],
-        "source": "SuperEnalotto.net",
-        "sourceUrl": "https://www.superenalotto.net/en/results/13-11-2026"
+        "source": "National-Lottery.com / SuperEnalotto",
+        "sourceUrl": "https://www.national-lottery.com/superenalotto/results/2026-archive"
       },
       {
         "date": "2026-11-12",
