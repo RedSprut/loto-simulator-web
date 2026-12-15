@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "generatedBy": "Lotto Simulator secure public bundle",
   "rulesMode": "recent-free-only",
   "freeRecentDrawsByGame": {
@@ -15,16 +15,16 @@
     "powerballAustralia": 10
   },
   "snapshot": {
-    "generatedAt": "2026-12-14T13:44:37.958Z",
-    "sourceFetchedAt": "2026-12-14T13:44:37.958Z",
+    "generatedAt": "2026-12-15T09:57:28.935Z",
+    "sourceFetchedAt": "2026-12-15T09:57:28.935Z",
     "updaterVersion": "update-results-db@2.0",
-    "snapshotVersion": "797212fe47a3d32b",
-    "updatedAt": "2026-12-14",
+    "snapshotVersion": "d80d3c737d3fbe05",
+    "updatedAt": "2026-12-15",
     "latestDrawByGame": {
       "lotto": "2026-12-12",
       "vikinglotto": "2026-12-09",
       "eurojackpot": "2026-12-11",
-      "powerball": "2026-12-12",
+      "powerball": "2026-12-14",
       "megaMillions": "2026-12-11",
       "euroMillions": "2026-12-11",
       "superEnalotto": "2026-12-12",
@@ -35,7 +35,7 @@
       "lotto": 613,
       "vikinglotto": 288,
       "eurojackpot": 493,
-      "powerball": 1445,
+      "powerball": 1446,
       "megaMillions": 176,
       "euroMillions": 1066,
       "superEnalotto": 4317,
@@ -64,8 +64,8 @@
       "powerball": {
         "status": "ok",
         "source": "NY Open Data / Powerball",
-        "fetched": 2037,
-        "merged": 1445
+        "fetched": 2038,
+        "merged": 1446
       },
       "megaMillions": {
         "status": "ok",
@@ -5617,6 +5617,83 @@
     ],
     "powerball": [
       {
+        "date": "2026-12-14",
+        "main": [
+          1,
+          2,
+          49,
+          55,
+          56
+        ],
+        "bonus": [
+          11
+        ],
+        "jackpot": 31,
+        "lotteryId": "powerball",
+        "source": "Powerball",
+        "sourceUrl": "https://www.powerball.com/draw-result?date=2026-12-14&gc=powerball",
+        "drawId": "2026-12-14T00:00:00.000",
+        "payoutTiers": [
+          {
+            "match": "5+1",
+            "label": "5+1",
+            "prizeAmount": 31000000,
+            "winners": 0
+          },
+          {
+            "match": "5+0",
+            "label": "5+0",
+            "prizeAmount": 1000000,
+            "winners": 0
+          },
+          {
+            "match": "4+1",
+            "label": "4+1",
+            "prizeAmount": 50000,
+            "winners": 5
+          },
+          {
+            "match": "4+0",
+            "label": "4+0",
+            "prizeAmount": 100,
+            "winners": 165
+          },
+          {
+            "match": "3+1",
+            "label": "3+1",
+            "prizeAmount": 100,
+            "winners": 410
+          },
+          {
+            "match": "3+0",
+            "label": "3+0",
+            "prizeAmount": 7,
+            "winners": 9942
+          },
+          {
+            "match": "2+1",
+            "label": "2+1",
+            "prizeAmount": 7,
+            "winners": 9774
+          },
+          {
+            "match": "1+1",
+            "label": "1+1",
+            "prizeAmount": 4,
+            "winners": 78518
+          },
+          {
+            "match": "0+1",
+            "label": "0+1",
+            "prizeAmount": 4,
+            "winners": 193130
+          }
+        ],
+        "currency": "USD",
+        "ruleVersion": "powerball-69-26",
+        "ruleEra": "current"
+      },
+      {
         "date": "2026-12-12",
         "main": [
           19,
@@ -6706,10 +6783,10 @@
         "bonus": [
           25
         ],
-        "jackpot": 32,
+        "jackpot": null,
         "lotteryId": "powerball",
-        "source": "Powerball",
-        "sourceUrl": "https://www.powerball.com/draw-result?date=2026-11-09&gc=powerball",
+        "source": "NY Open Data / Powerball",
+        "sourceUrl": "https://www.powerball.com/previous-results",
         "drawId": "2026-11-09T00:00:00.000",
         "payoutTiers": [
           {
@@ -7843,83 +7920,6 @@
             "label": "0+1",
             "prizeAmount": 4,
             "winners": 372570
-          }
-        ],
-        "currency": "USD",
-        "ruleVersion": "powerball-69-26",
-        "ruleEra": "current"
-      },
-      {
-        "date": "2026-10-05",
-        "main": [
-          16,
-          23,
-          32,
-          36,
-          54
-        ],
-        "bonus": [
-          9
-        ],
-        "jackpot": null,
-        "lotteryId": "powerball",
-        "source": "NY Open Data / Powerball",
-        "sourceUrl": "https://www.powerball.com/previous-results",
-        "drawId": "2026-10-05T00:00:00.000",
-        "payoutTiers": [
-          {
-            "match": "5+1",
-            "label": "5+1",
-            "prizeAmount": 463000000,
-            "winners": 0
-          },
-          {
-            "match": "5+0",
-            "label": "5+0",
-            "prizeAmount": 1000000,
-            "winners": 1
-          },
-          {
-            "match": "4+1",
-            "label": "4+1",
-            "prizeAmount": 50000,
-            "winners": 18
-          },
-          {
-            "match": "4+0",
-            "label": "4+0",
-            "prizeAmount": 100,
-            "winners": 499
-          },
-          {
-            "match": "3+1",
-            "label": "3+1",
-            "prizeAmount": 100,
-            "winners": 1110
-          },
-          {
-            "match": "3+0",
-            "label": "3+0",
-            "prizeAmount": 7,
-            "winners": 24119
-          },
-          {
-            "match": "2+1",
-            "label": "2+1",
-            "prizeAmount": 7,
-            "winners": 20370
-          },
-          {
-            "match": "1+1",
-            "label": "1+1",
-            "prizeAmount": 4,
-            "winners": 146890
-          },
-          {
-            "match": "0+1",
-            "label": "0+1",
-            "prizeAmount": 4,
-            "winners": 351767
           }
         ],
         "currency": "USD",
