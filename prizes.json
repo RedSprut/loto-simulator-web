@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "generatedBy": "scripts/update-results-db.mjs --prizes-out",
   "purpose": "public-prize-and-winner-statistics",
   "containsHistoricalWinningNumbers": false,
@@ -31563,6 +31563,52 @@
       }
     ],
     "vikinglotto": [
+      {
+        "date": "2026-12-16",
+        "lotteryId": "vikinglotto",
+        "currency": "NOK",
+        "jackpot": 224.3,
+        "payoutTiers": [
+          {
+            "match": "6+1",
+            "label": "6+1",
+            "prizeAmount": 0,
+            "winners": 0
+          },
+          {
+            "match": "6+0",
+            "label": "6+0",
+            "prizeAmount": 735585,
+            "winners": 2
+          },
+          {
+            "match": "5+1",
+            "label": "5+1",
+            "prizeAmount": 45845,
+            "winners": 26
+          },
+          {
+            "match": "5+0",
+            "label": "5+0",
+            "prizeAmount": 3740,
+            "winners": 131
+          },
+          {
+            "match": "4",
+            "label": "4",
+            "prizeAmount": 160,
+            "winners": 6981
+          },
+          {
+            "match": "3",
+            "label": "3",
+            "prizeAmount": 85,
+            "winners": 121336
+          }
+        ],
+        "source": "Norsk Tipping",
+        "sourceUrl": "https://www.norsk-tipping.no/lotteri/vikinglotto/resultater"
+      },
       {
         "date": "2026-12-09",
         "lotteryId": "vikinglotto",
@@ -85324,6 +85370,70 @@
     ],
     "powerball": [
       {
+        "date": "2026-12-16",
+        "lotteryId": "powerball",
+        "currency": "USD",
+        "jackpot": 44,
+        "payoutTiers": [
+          {
+            "match": "5+1",
+            "label": "5+1",
+            "prizeAmount": 44000000,
+            "winners": 0
+          },
+          {
+            "match": "5+0",
+            "label": "5+0",
+            "prizeAmount": 1000000,
+            "winners": 0
+          },
+          {
+            "match": "4+1",
+            "label": "4+1",
+            "prizeAmount": 50000,
+            "winners": 7
+          },
+          {
+            "match": "4+0",
+            "label": "4+0",
+            "prizeAmount": 100,
+            "winners": 281
+          },
+          {
+            "match": "3+1",
+            "label": "3+1",
+            "prizeAmount": 100,
+            "winners": 599
+          },
+          {
+            "match": "3+0",
+            "label": "3+0",
+            "prizeAmount": 7,
+            "winners": 17098
+          },
+          {
+            "match": "2+1",
+            "label": "2+1",
+            "prizeAmount": 7,
+            "winners": 11507
+          },
+          {
+            "match": "1+1",
+            "label": "1+1",
+            "prizeAmount": 4,
+            "winners": 83833
+          },
+          {
+            "match": "0+1",
+            "label": "0+1",
+            "prizeAmount": 4,
+            "winners": 191135
+          }
+        ],
+        "source": "Powerball",
+        "sourceUrl": "https://www.powerball.com/draw-result?date=2026-12-16&gc=powerball"
+      },
+      {
         "date": "2026-12-14",
         "lotteryId": "powerball",
         "currency": "USD",
@@ -86223,7 +86333,7 @@
         "date": "2026-11-11",
         "lotteryId": "powerball",
         "currency": "USD",
-        "jackpot": 45,
+        "jackpot": null,
         "payoutTiers": [
           {
             "match": "5+1",
@@ -86280,8 +86390,8 @@
             "winners": 225851
           }
         ],
-        "source": "Powerball",
-        "sourceUrl": "https://www.powerball.com/draw-result?date=2026-11-11&gc=powerball"
+        "source": "NY Open Data / Powerball",
+        "sourceUrl": "https://www.powerball.com/previous-results"
       },
       {
         "date": "2026-11-09",
@@ -117484,6 +117594,71 @@
     ],
     "powerballAustralia": [
       {
+        "date": "2026-12-17",
+        "lotteryId": "powerballAustralia",
+        "currency": "AUD",
+        "jackpot": 20,
+        "jackpotRolledOver": true,
+        "payoutTiers": [
+          {
+            "match": "7+1",
+            "label": "Division 1",
+            "prizeAmount": 0,
+            "winners": 0
+          },
+          {
+            "match": "7+0",
+            "label": "Division 2",
+            "prizeAmount": 188666.45,
+            "winners": 3
+          },
+          {
+            "match": "6+1",
+            "label": "Division 3",
+            "prizeAmount": 12281.6,
+            "winners": 57
+          },
+          {
+            "match": "6+0",
+            "label": "Division 4",
+            "prizeAmount": 537.1,
+            "winners": 1137
+          },
+          {
+            "match": "5+1",
+            "label": "Division 5",
+            "prizeAmount": 214.65,
+            "winners": 2151
+          },
+          {
+            "match": "4+1",
+            "label": "Division 6",
+            "prizeAmount": 91.35,
+            "winners": 31471
+          },
+          {
+            "match": "5+0",
+            "label": "Division 7",
+            "prizeAmount": 53.95,
+            "winners": 41396
+          },
+          {
+            "match": "3+1",
+            "label": "Division 8",
+            "prizeAmount": 23.6,
+            "winners": 201974
+          },
+          {
+            "match": "2+1",
+            "label": "Division 9",
+            "prizeAmount": 14.05,
+            "winners": 582492
+          }
+        ],
+        "source": "The Lott",
+        "sourceUrl": "https://www.thelott.com/powerball/results"
+      },
+      {
         "date": "2026-12-10",
         "lotteryId": "powerballAustralia",
         "currency": "AUD",
@@ -118070,7 +118245,7 @@
         "date": "2026-10-08",
         "lotteryId": "powerballAustralia",
         "currency": "AUD",
-        "jackpot": 60,
+        "jackpot": null,
         "payoutTiers": [
           {
             "match": "7+1",
@@ -118127,8 +118302,8 @@
             "winners": 1109688
           }
         ],
-        "source": "The Lott",
-        "sourceUrl": "https://www.thelott.com/powerball/results",
+        "source": "Australia National Lottery / The Lott",
+        "sourceUrl": "https://australia.national-lottery.com/powerball/results-archive-2026",
         "jackpotRolledOver": true
       },
       {

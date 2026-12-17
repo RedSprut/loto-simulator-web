@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "freeRecentDrawsByGame": {
     "lotto": 15,
     "vikinglotto": 15,
@@ -365,7 +365,7 @@
       "freeDraws": 15
     },
     "vikinglotto": {
-      "availableDraws": 773,
+      "availableDraws": 774,
       "freeDraws": 15
     },
     "eurojackpot": {
@@ -373,7 +373,7 @@
       "freeDraws": 30
     },
     "powerball": {
-      "availableDraws": 2038,
+      "availableDraws": 2039,
       "freeDraws": 30
     },
     "megaMillions": {
@@ -393,7 +393,7 @@
       "freeDraws": 8
     },
     "powerballAustralia": {
-      "availableDraws": 1595,
+      "availableDraws": 1596,
       "freeDraws": 10
     }
   }
