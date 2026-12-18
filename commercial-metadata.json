@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "freeRecentDrawsByGame": {
     "lotto": 15,
     "vikinglotto": 15,
@@ -385,7 +385,7 @@
       "freeDraws": 51
     },
     "superEnalotto": {
-      "availableDraws": 4319,
+      "availableDraws": 4320,
       "freeDraws": 30
     },
     "lottoMax": {

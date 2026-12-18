@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "generatedBy": "scripts/update-results-db.mjs --prizes-out",
   "purpose": "public-prize-and-winner-statistics",
   "containsHistoricalWinningNumbers": false,
@@ -108840,6 +108840,52 @@
     ],
     "superEnalotto": [
       {
+        "date": "2026-12-17",
+        "lotteryId": "superEnalotto",
+        "currency": "EUR",
+        "jackpot": 68.2,
+        "payoutTiers": [
+          {
+            "match": "6",
+            "label": "Match 6",
+            "prizeAmount": 68154015.99,
+            "winners": 0
+          },
+          {
+            "match": "5+1",
+            "label": "Match 5 + Jolly",
+            "prizeAmount": 0,
+            "winners": 0
+          },
+          {
+            "match": "5+0",
+            "label": "Match 5",
+            "prizeAmount": 33499.17,
+            "winners": 5
+          },
+          {
+            "match": "4",
+            "label": "Match 4",
+            "prizeAmount": 456.61,
+            "winners": 373
+          },
+          {
+            "match": "3",
+            "label": "Match 3",
+            "prizeAmount": 33.23,
+            "winners": 15446
+          },
+          {
+            "match": "2",
+            "label": "Match 2",
+            "prizeAmount": 5.85,
+            "winners": 272268
+          }
+        ],
+        "source": "SuperEnalotto.net",
+        "sourceUrl": "https://www.superenalotto.net/en/results/17-12-2026"
+      },
+      {
         "date": "2026-12-15",
         "lotteryId": "superEnalotto",
         "currency": "EUR",
@@ -109487,7 +109533,7 @@
         "date": "2026-11-20",
         "lotteryId": "superEnalotto",
         "currency": "EUR",
-        "jackpot": 56.6,
+        "jackpot": null,
         "payoutTiers": [
           {
             "match": "6",
@@ -109526,8 +109572,8 @@
             "winners": 202518
           }
         ],
-        "source": "SuperEnalotto.net",
-        "sourceUrl": "https://www.superenalotto.net/en/results/20-11-2026"
+        "source": "National-Lottery.com / SuperEnalotto",
+        "sourceUrl": "https://www.national-lottery.com/superenalotto/results/2026-archive"
       },
       {
         "date": "2026-11-19",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "generatedBy": "Lotto Simulator secure public bundle",
   "rulesMode": "recent-free-only",
   "freeRecentDrawsByGame": {
@@ -15,11 +15,11 @@
     "powerballAustralia": 10
   },
   "snapshot": {
-    "generatedAt": "2026-12-17T13:55:19.084Z",
-    "sourceFetchedAt": "2026-12-17T13:55:19.084Z",
+    "generatedAt": "2026-12-18T12:47:36.903Z",
+    "sourceFetchedAt": "2026-12-18T12:47:36.903Z",
     "updaterVersion": "update-results-db@2.0",
-    "snapshotVersion": "b40ed52038c10334",
-    "updatedAt": "2026-12-17",
+    "snapshotVersion": "93489fcccf766326",
+    "updatedAt": "2026-12-18",
     "latestDrawByGame": {
       "lotto": "2026-12-12",
       "vikinglotto": "2026-12-16",
@@ -27,7 +27,7 @@
       "powerball": "2026-12-16",
       "megaMillions": "2026-12-15",
       "euroMillions": "2026-12-15",
-      "superEnalotto": "2026-12-15",
+      "superEnalotto": "2026-12-17",
       "lottoMax": "2026-12-15",
       "powerballAustralia": "2026-12-17"
     },
@@ -38,7 +38,7 @@
       "powerball": 1447,
       "megaMillions": 177,
       "euroMillions": 1067,
-      "superEnalotto": 4319,
+      "superEnalotto": 4320,
       "lottoMax": 71,
       "powerballAustralia": 453
     },
@@ -82,8 +82,8 @@
       "superEnalotto": {
         "status": "ok",
         "source": "National-Lottery.com / Lottologia",
-        "fetched": 4319,
-        "merged": 4319
+        "fetched": 4320,
+        "merged": 4320
       },
       "lottoMax": {
         "status": "ok",
@@ -13735,6 +13735,67 @@
     ],
     "superEnalotto": [
       {
+        "date": "2026-12-17",
+        "main": [
+          10,
+          38,
+          41,
+          51,
+          55,
+          60
+        ],
+        "bonus": [
+          39
+        ],
+        "jackpot": 68.2,
+        "lotteryId": "superEnalotto",
+        "source": "SuperEnalotto.net",
+        "sourceUrl": "https://www.superenalotto.net/en/results/17-12-2026",
+        "drawId": null,
+        "superStar": 9,
+        "payoutTiers": [
+          {
+            "match": "6",
+            "label": "Match 6",
+            "prizeAmount": 68154015.99,
+            "winners": 0
+          },
+          {
+            "match": "5+1",
+            "label": "Match 5 + Jolly",
+            "prizeAmount": 0,
+            "winners": 0
+          },
+          {
+            "match": "5+0",
+            "label": "Match 5",
+            "prizeAmount": 33499.17,
+            "winners": 5
+          },
+          {
+            "match": "4",
+            "label": "Match 4",
+            "prizeAmount": 456.61,
+            "winners": 373
+          },
+          {
+            "match": "3",
+            "label": "Match 3",
+            "prizeAmount": 33.23,
+            "winners": 15446
+          },
+          {
+            "match": "2",
+            "label": "Match 2",
+            "prizeAmount": 5.85,
+            "winners": 272268
+          }
+        ],
+        "currency": "EUR",
+        "ruleVersion": "superenalotto-6-90",
+        "ruleEra": "current"
+      },
+      {
         "date": "2026-12-15",
         "main": [
           1,
@@ -14601,10 +14662,10 @@
         "bonus": [
           46
         ],
-        "jackpot": 56.6,
+        "jackpot": null,
         "lotteryId": "superEnalotto",
-        "source": "SuperEnalotto.net",
-        "sourceUrl": "https://www.superenalotto.net/en/results/20-11-2026",
+        "source": "National-Lottery.com / SuperEnalotto",
+        "sourceUrl": "https://www.national-lottery.com/superenalotto/results/2026-archive",
         "drawId": null,
         "superStar": 48,
         "ruleVersion": "superenalotto-6-90",
@@ -15497,67 +15558,6 @@
             "label": "Match 2",
             "prizeAmount": 6.14,
             "winners": 257764
-          }
-        ],
-        "currency": "EUR",
-        "ruleVersion": "superenalotto-6-90",
-        "ruleEra": "current"
-      },
-      {
-        "date": "2026-10-24",
-        "main": [
-          11,
-          17,
-          32,
-          50,
-          73,
-          80
-        ],
-        "bonus": [
-          62
-        ],
-        "jackpot": null,
-        "lotteryId": "superEnalotto",
-        "source": "National-Lottery.com / SuperEnalotto",
-        "sourceUrl": "https://www.national-lottery.com/superenalotto/results/2026-archive",
-        "drawId": null,
-        "superStar": 24,
-        "payoutTiers": [
-          {
-            "match": "6",
-            "label": "Match 6",
-            "prizeAmount": 45019655.88,
-            "winners": 0
-          },
-          {
-            "match": "5+1",
-            "label": "Match 5 + Jolly",
-            "prizeAmount": 0,
-            "winners": 0
-          },
-          {
-            "match": "5+0",
-            "label": "Match 5",
-            "prizeAmount": 37509.78,
-            "winners": 5
-          },
-          {
-            "match": "4",
-            "label": "Match 4",
-            "prizeAmount": 272.98,
-            "winners": 701
-          },
-          {
-            "match": "3",
-            "label": "Match 3",
-            "prizeAmount": 25.52,
-            "winners": 22539
-          },
-          {
-            "match": "2",
-            "label": "Match 2",
-            "prizeAmount": 5.08,
-            "winners": 351217
           }
         ],
         "currency": "EUR",
