@@ -8,6 +8,52 @@
   "games": {
     "lotto": [
       {
+        "date": "2026-12-19",
+        "lotteryId": "lotto",
+        "currency": "NOK",
+        "jackpot": 9.1,
+        "payoutTiers": [
+          {
+            "match": "7",
+            "label": "7 rette",
+            "prizeAmount": 9093395,
+            "winners": 2
+          },
+          {
+            "match": "6+1",
+            "label": "6 + 1 rette",
+            "prizeAmount": 150980,
+            "winners": 17
+          },
+          {
+            "match": "6",
+            "label": "6 rette",
+            "prizeAmount": 5035,
+            "winners": 534
+          },
+          {
+            "match": "5",
+            "label": "5 rette",
+            "prizeAmount": 115,
+            "winners": 25122
+          },
+          {
+            "match": "4",
+            "label": "4 rette",
+            "prizeAmount": 50,
+            "winners": 362492
+          },
+          {
+            "match": "supertrekning",
+            "label": "Supertrekning",
+            "prizeAmount": 1000000,
+            "winners": 42
+          }
+        ],
+        "source": "Norsk Tipping",
+        "sourceUrl": "https://www.norsk-tipping.no/lotteri/lotto/resultater"
+      },
+      {
         "date": "2026-12-12",
         "lotteryId": "lotto",
         "currency": "NOK",
