@@ -15,20 +15,20 @@
     "powerballAustralia": 10
   },
   "snapshot": {
-    "generatedAt": "2026-12-19T05:25:22.889Z",
-    "sourceFetchedAt": "2026-12-19T05:25:22.889Z",
+    "generatedAt": "2026-12-19T09:08:29.505Z",
+    "sourceFetchedAt": "2026-12-19T09:08:29.505Z",
     "updaterVersion": "update-results-db@2.0",
-    "snapshotVersion": "d1ae052a98452921",
+    "snapshotVersion": "233dd4494af8cf87",
     "updatedAt": "2026-12-19",
     "latestDrawByGame": {
       "lotto": "2026-12-12",
       "vikinglotto": "2026-12-16",
       "eurojackpot": "2026-12-18",
       "powerball": "2026-12-16",
-      "megaMillions": "2026-12-15",
+      "megaMillions": "2026-12-18",
       "euroMillions": "2026-12-18",
       "superEnalotto": "2026-12-18",
-      "lottoMax": "2026-12-15",
+      "lottoMax": "2026-12-18",
       "powerballAustralia": "2026-12-17"
     },
     "recordCountByGame": {
@@ -36,10 +36,10 @@
       "vikinglotto": 289,
       "eurojackpot": 495,
       "powerball": 1447,
-      "megaMillions": 177,
+      "megaMillions": 178,
       "euroMillions": 1068,
       "superEnalotto": 4321,
-      "lottoMax": 71,
+      "lottoMax": 72,
       "powerballAustralia": 453
     },
     "sourceStatusByGame": {
@@ -70,8 +70,8 @@
       "megaMillions": {
         "status": "ok",
         "source": "NY Open Data / Mega Millions",
-        "fetched": 2566,
-        "merged": 177
+        "fetched": 2567,
+        "merged": 178
       },
       "euroMillions": {
         "status": "ok",
@@ -88,8 +88,8 @@
       "lottoMax": {
         "status": "ok",
         "source": "WCLC",
-        "fetched": 204,
-        "merged": 71
+        "fetched": 205,
+        "merged": 72
       },
       "powerballAustralia": {
         "status": "ok",
@@ -7929,6 +7929,83 @@
     ],
     "megaMillions": [
       {
+        "date": "2026-12-18",
+        "main": [
+          17,
+          48,
+          50,
+          55,
+          70
+        ],
+        "bonus": [
+          13
+        ],
+        "jackpot": 70,
+        "lotteryId": "megaMillions",
+        "source": "Mega Millions",
+        "sourceUrl": "https://www.megamillions.com/Winning-Numbers/Previous-Drawings/Previous-Drawing-Page.aspx?date=2026-12-18",
+        "drawId": "2026-12-18T00:00:00.000",
+        "payoutTiers": [
+          {
+            "match": "5+1",
+            "label": "5+1",
+            "prizeAmount": 70000000,
+            "winners": 0
+          },
+          {
+            "match": "5+0",
+            "label": "5+0",
+            "prizeAmount": 2000000,
+            "winners": 1
+          },
+          {
+            "match": "4+1",
+            "label": "4+1",
+            "prizeAmount": 20000,
+            "winners": 7
+          },
+          {
+            "match": "4+0",
+            "label": "4+0",
+            "prizeAmount": 1000,
+            "winners": 106
+          },
+          {
+            "match": "3+1",
+            "label": "3+1",
+            "prizeAmount": 400,
+            "winners": 285
+          },
+          {
+            "match": "3+0",
+            "label": "3+0",
+            "prizeAmount": 20,
+            "winners": 6434
+          },
+          {
+            "match": "2+1",
+            "label": "2+1",
+            "prizeAmount": 20,
+            "winners": 6075
+          },
+          {
+            "match": "1+1",
+            "label": "1+1",
+            "prizeAmount": 14,
+            "winners": 51287
+          },
+          {
+            "match": "0+1",
+            "label": "0+1",
+            "prizeAmount": 10,
+            "winners": 137710
+          }
+        ],
+        "currency": "USD",
+        "ruleVersion": "mega-70-24",
+        "ruleEra": "current"
+      },
+      {
         "date": "2026-12-15",
         "main": [
           10,
@@ -8769,83 +8846,6 @@
             "label": "0+1",
             "prizeAmount": 10,
             "winners": 202704
-          }
-        ],
-        "currency": "USD",
-        "ruleVersion": "mega-70-24",
-        "ruleEra": "current"
-      },
-      {
-        "date": "2026-11-06",
-        "main": [
-          27,
-          34,
-          44,
-          53,
-          64
-        ],
-        "bonus": [
-          1
-        ],
-        "jackpot": 505,
-        "lotteryId": "megaMillions",
-        "source": "Mega Millions",
-        "sourceUrl": "https://www.megamillions.com/Winning-Numbers/Previous-Drawings/Previous-Drawing-Page.aspx?date=2026-11-06",
-        "drawId": "2026-11-06T00:00:00.000",
-        "payoutTiers": [
-          {
-            "match": "5+1",
-            "label": "5+1",
-            "prizeAmount": 505000000,
-            "winners": 0
-          },
-          {
-            "match": "5+0",
-            "label": "5+0",
-            "prizeAmount": 2000000,
-            "winners": 0
-          },
-          {
-            "match": "4+1",
-            "label": "4+1",
-            "prizeAmount": 20000,
-            "winners": 6
-          },
-          {
-            "match": "4+0",
-            "label": "4+0",
-            "prizeAmount": 1000,
-            "winners": 165
-          },
-          {
-            "match": "3+1",
-            "label": "3+1",
-            "prizeAmount": 400,
-            "winners": 432
-          },
-          {
-            "match": "3+0",
-            "label": "3+0",
-            "prizeAmount": 20,
-            "winners": 11562
-          },
-          {
-            "match": "2+1",
-            "label": "2+1",
-            "prizeAmount": 20,
-            "winners": 9719
-          },
-          {
-            "match": "1+1",
-            "label": "1+1",
-            "prizeAmount": 14,
-            "winners": 77973
-          },
-          {
-            "match": "0+1",
-            "label": "0+1",
-            "prizeAmount": 10,
-            "winners": 200677
           }
         ],
         "currency": "USD",
@@ -15648,6 +15648,28 @@
     ],
     "lottoMax": [
       {
+        "date": "2026-12-18",
+        "main": [
+          3,
+          5,
+          8,
+          15,
+          31,
+          33,
+          35
+        ],
+        "bonus": [
+          47
+        ],
+        "jackpot": null,
+        "lotteryId": "lottoMax",
+        "source": "lottomaxnumbers.com",
+        "sourceUrl": "https://www.lottomaxnumbers.com/numbers/2026",
+        "drawId": null,
+        "ruleVersion": "lottomax-7-52",
+        "ruleEra": "current"
+      },
+      {
         "date": "2026-12-15",
         "main": [
           14,
@@ -15914,85 +15936,6 @@
         "currency": "CAD",
         "ruleVersion": "lottomax-7-52",
         "ruleEra": "current"
-      },
-      {
-        "date": "2026-11-20",
-        "main": [
-          6,
-          8,
-          20,
-          33,
-          40,
-          44,
-          47
-        ],
-        "bonus": [
-          41
-        ],
-        "jackpot": null,
-        "lotteryId": "lottoMax",
-        "source": "lottomaxnumbers.com",
-        "sourceUrl": "https://www.lottomaxnumbers.com/numbers/2026",
-        "drawId": null,
-        "ruleVersion": "lottomax-7-52",
-        "ruleEra": "current",
-        "payoutTiers": [
-          {
-            "match": "7",
-            "label": "7 of 7",
-            "prizeAmount": null,
-            "winners": 0
-          },
-          {
-            "match": "6+1",
-            "label": "6 of 7 + Bonus",
-            "prizeAmount": 162984.3,
-            "winners": 1
-          },
-          {
-            "match": "6+0",
-            "label": "6 of 7",
-            "prizeAmount": 5357,
-            "winners": 31
-          },
-          {
-            "match": "5+1",
-            "label": "5 of 7 + Bonus",
-            "prizeAmount": 1173.1,
-            "winners": 92
-          },
-          {
-            "match": "5+0",
-            "label": "5 of 7",
-            "prizeAmount": 111.7,
-            "winners": 2168
-          },
-          {
-            "match": "4+1",
-            "label": "4 of 7 + Bonus",
-            "prizeAmount": 56.4,
-            "winners": 3578
-          },
-          {
-            "match": "4+0",
-            "label": "4 of 7",
-            "prizeAmount": 20,
-            "winners": 51811
-          },
-          {
-            "match": "3+1",
-            "label": "3 of 7 + Bonus",
-            "prizeAmount": 20,
-            "winners": 50881
-          },
-          {
-            "match": "3+0",
-            "label": "3 of 7",
-            "prizeAmount": null,
-            "winners": 532837
-          }
-        ],
-        "currency": "CAD"
       }
     ],
     "powerballAustralia": [
