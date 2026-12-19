@@ -15,8 +15,8 @@
     "powerballAustralia": 10
   },
   "snapshot": {
-    "generatedAt": "2026-12-19T14:36:37.136Z",
-    "sourceFetchedAt": "2026-12-19T14:36:37.136Z",
+    "generatedAt": "2026-12-19T19:04:22.030Z",
+    "sourceFetchedAt": "2026-12-19T19:04:22.030Z",
     "updaterVersion": "update-results-db@2.0",
     "snapshotVersion": "233dd4494af8cf87",
     "updatedAt": "2026-12-19",
@@ -46,7 +46,7 @@
       "lotto": {
         "status": "ok",
         "source": "Norsk Tipping",
-        "fetched": 780,
+        "fetched": 781,
         "merged": 613
       },
       "vikinglotto": {
