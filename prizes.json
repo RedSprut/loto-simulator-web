@@ -85903,7 +85903,7 @@
         "date": "2026-11-30",
         "lotteryId": "powerball",
         "currency": "USD",
-        "jackpot": 63,
+        "jackpot": null,
         "payoutTiers": [
           {
             "match": "5+1",
@@ -85960,8 +85960,8 @@
             "winners": 195939
           }
         ],
-        "source": "Powerball",
-        "sourceUrl": "https://www.powerball.com/draw-result?date=2026-11-30&gc=powerball"
+        "source": "NY Open Data / Powerball",
+        "sourceUrl": "https://www.powerball.com/previous-results"
       },
       {
         "date": "2026-11-28",
