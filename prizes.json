@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "generatedBy": "scripts/update-results-db.mjs --prizes-out",
   "purpose": "public-prize-and-winner-statistics",
   "containsHistoricalWinningNumbers": false,
@@ -85498,6 +85498,70 @@
     ],
     "powerball": [
       {
+        "date": "2026-12-21",
+        "lotteryId": "powerball",
+        "currency": "USD",
+        "jackpot": 77,
+        "payoutTiers": [
+          {
+            "match": "5+1",
+            "label": "5+1",
+            "prizeAmount": 77000000,
+            "winners": 0
+          },
+          {
+            "match": "5+0",
+            "label": "5+0",
+            "prizeAmount": 1000000,
+            "winners": 2
+          },
+          {
+            "match": "4+1",
+            "label": "4+1",
+            "prizeAmount": 50000,
+            "winners": 13
+          },
+          {
+            "match": "4+0",
+            "label": "4+0",
+            "prizeAmount": 100,
+            "winners": 394
+          },
+          {
+            "match": "3+1",
+            "label": "3+1",
+            "prizeAmount": 100,
+            "winners": 839
+          },
+          {
+            "match": "3+0",
+            "label": "3+0",
+            "prizeAmount": 7,
+            "winners": 21298
+          },
+          {
+            "match": "2+1",
+            "label": "2+1",
+            "prizeAmount": 7,
+            "winners": 14699
+          },
+          {
+            "match": "1+1",
+            "label": "1+1",
+            "prizeAmount": 4,
+            "winners": 96731
+          },
+          {
+            "match": "0+1",
+            "label": "0+1",
+            "prizeAmount": 4,
+            "winners": 210589
+          }
+        ],
+        "source": "Powerball",
+        "sourceUrl": "https://www.powerball.com/draw-result?date=2026-12-21&gc=powerball"
+      },
+      {
         "date": "2026-12-19",
         "lotteryId": "powerball",
         "currency": "USD",
@@ -86397,7 +86461,7 @@
         "date": "2026-11-16",
         "lotteryId": "powerball",
         "currency": "USD",
-        "jackpot": 79,
+        "jackpot": null,
         "payoutTiers": [
           {
             "match": "5+1",
@@ -86454,8 +86518,8 @@
             "winners": 206346
           }
         ],
-        "source": "Powerball",
-        "sourceUrl": "https://www.powerball.com/draw-result?date=2026-11-16&gc=powerball"
+        "source": "NY Open Data / Powerball",
+        "sourceUrl": "https://www.powerball.com/previous-results"
       },
       {
         "date": "2026-11-14",
@@ -109184,6 +109248,52 @@
     ],
     "superEnalotto": [
       {
+        "date": "2026-12-21",
+        "lotteryId": "superEnalotto",
+        "currency": "EUR",
+        "jackpot": 71,
+        "payoutTiers": [
+          {
+            "match": "6",
+            "label": "Match 6",
+            "prizeAmount": 70958753.98,
+            "winners": 0
+          },
+          {
+            "match": "5+1",
+            "label": "Match 5 + Jolly",
+            "prizeAmount": 0,
+            "winners": 0
+          },
+          {
+            "match": "5+0",
+            "label": "Match 5",
+            "prizeAmount": 54231.4,
+            "winners": 2
+          },
+          {
+            "match": "4",
+            "label": "Match 4",
+            "prizeAmount": 237.78,
+            "winners": 468
+          },
+          {
+            "match": "3",
+            "label": "Match 3",
+            "prizeAmount": 18.52,
+            "winners": 17997
+          },
+          {
+            "match": "2",
+            "label": "Match 2",
+            "prizeAmount": 5,
+            "winners": 254846
+          }
+        ],
+        "source": "SuperEnalotto.net",
+        "sourceUrl": "https://www.superenalotto.net/en/results/21-12-2026"
+      },
+      {
         "date": "2026-12-19",
         "lotteryId": "superEnalotto",
         "currency": "EUR",
@@ -109831,7 +109941,7 @@
         "date": "2026-11-26",
         "lotteryId": "superEnalotto",
         "currency": "EUR",
-        "jackpot": 59,
+        "jackpot": null,
         "payoutTiers": [
           {
             "match": "6",
@@ -109870,8 +109980,8 @@
             "winners": 312098
           }
         ],
-        "source": "SuperEnalotto.net",
-        "sourceUrl": "https://www.superenalotto.net/en/results/26-11-2026"
+        "source": "National-Lottery.com / SuperEnalotto",
+        "sourceUrl": "https://www.national-lottery.com/superenalotto/results/2026-archive"
       },
       {
         "date": "2026-11-24",
