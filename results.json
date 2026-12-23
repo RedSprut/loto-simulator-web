@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "generatedBy": "Lotto Simulator secure public bundle",
   "rulesMode": "recent-free-only",
   "freeRecentDrawsByGame": {
@@ -15,11 +15,11 @@
     "powerballAustralia": 10
   },
   "snapshot": {
-    "generatedAt": "2026-12-22T13:41:50.027Z",
-    "sourceFetchedAt": "2026-12-22T13:41:50.027Z",
+    "generatedAt": "2026-12-23T08:10:26.285Z",
+    "sourceFetchedAt": "2026-12-23T08:10:26.285Z",
     "updaterVersion": "update-results-db@2.0",
-    "snapshotVersion": "8e111a49d934fa88",
-    "updatedAt": "2026-12-22",
+    "snapshotVersion": "b6e640c38d894a1a",
+    "updatedAt": "2026-12-23",
     "latestDrawByGame": {
       "lotto": "2026-12-19",
       "vikinglotto": "2026-12-16",
