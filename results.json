@@ -15,17 +15,17 @@
     "powerballAustralia": 10
   },
   "snapshot": {
-    "generatedAt": "2026-12-23T08:25:31.059Z",
-    "sourceFetchedAt": "2026-12-23T08:25:31.059Z",
+    "generatedAt": "2026-12-23T08:46:07.827Z",
+    "sourceFetchedAt": "2026-12-23T08:46:07.827Z",
     "updaterVersion": "update-results-db@2.0",
-    "snapshotVersion": "b6e640c38d894a1a",
+    "snapshotVersion": "c1d01aff844b8580",
     "updatedAt": "2026-12-23",
     "latestDrawByGame": {
       "lotto": "2026-12-19",
       "vikinglotto": "2026-12-16",
       "eurojackpot": "2026-12-18",
       "powerball": "2026-12-21",
-      "megaMillions": "2026-12-18",
+      "megaMillions": "2026-12-22",
       "euroMillions": "2026-12-18",
       "superEnalotto": "2026-12-21",
       "lottoMax": "2026-12-18",
@@ -36,7 +36,7 @@
       "vikinglotto": 289,
       "eurojackpot": 495,
       "powerball": 1449,
-      "megaMillions": 178,
+      "megaMillions": 179,
       "euroMillions": 1068,
       "superEnalotto": 4323,
       "lottoMax": 72,
@@ -70,8 +70,8 @@
       "megaMillions": {
         "status": "ok",
         "source": "NY Open Data / Mega Millions",
-        "fetched": 2567,
-        "merged": 178
+        "fetched": 2568,
+        "merged": 179
       },
       "euroMillions": {
         "status": "ok",
@@ -7935,6 +7935,26 @@
     ],
     "megaMillions": [
       {
+        "date": "2026-12-22",
+        "main": [
+          13,
+          17,
+          20,
+          32,
+          50
+        ],
+        "bonus": [
+          20
+        ],
+        "jackpot": null,
+        "lotteryId": "megaMillions",
+        "source": "NY Open Data / Mega Millions",
+        "sourceUrl": "https://www.megamillions.com/winning-numbers/previous-drawings",
+        "drawId": "2026-12-22T00:00:00.000",
+        "ruleVersion": "mega-70-24",
+        "ruleEra": "current"
+      },
+      {
         "date": "2026-12-18",
         "main": [
           17,
@@ -8775,83 +8795,6 @@
             "label": "0+1",
             "prizeAmount": 10,
             "winners": 224529
-          }
-        ],
-        "currency": "USD",
-        "ruleVersion": "mega-70-24",
-        "ruleEra": "current"
-      },
-      {
-        "date": "2026-11-10",
-        "main": [
-          2,
-          18,
-          25,
-          30,
-          65
-        ],
-        "bonus": [
-          22
-        ],
-        "jackpot": 529,
-        "lotteryId": "megaMillions",
-        "source": "Mega Millions",
-        "sourceUrl": "https://www.megamillions.com/Winning-Numbers/Previous-Drawings/Previous-Drawing-Page.aspx?date=2026-11-10",
-        "drawId": "2026-11-10T00:00:00.000",
-        "payoutTiers": [
-          {
-            "match": "5+1",
-            "label": "5+1",
-            "prizeAmount": 529000000,
-            "winners": 0
-          },
-          {
-            "match": "5+0",
-            "label": "5+0",
-            "prizeAmount": 2000000,
-            "winners": 1
-          },
-          {
-            "match": "4+1",
-            "label": "4+1",
-            "prizeAmount": 20000,
-            "winners": 3
-          },
-          {
-            "match": "4+0",
-            "label": "4+0",
-            "prizeAmount": 1000,
-            "winners": 230
-          },
-          {
-            "match": "3+1",
-            "label": "3+1",
-            "prizeAmount": 400,
-            "winners": 527
-          },
-          {
-            "match": "3+0",
-            "label": "3+0",
-            "prizeAmount": 20,
-            "winners": 13209
-          },
-          {
-            "match": "2+1",
-            "label": "2+1",
-            "prizeAmount": 20,
-            "winners": 11121
-          },
-          {
-            "match": "1+1",
-            "label": "1+1",
-            "prizeAmount": 14,
-            "winners": 84281
-          },
-          {
-            "match": "0+1",
-            "label": "0+1",
-            "prizeAmount": 10,
-            "winners": 202704
           }
         ],
         "currency": "USD",

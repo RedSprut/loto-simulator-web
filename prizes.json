@@ -91519,7 +91519,7 @@
         "date": "2026-10-30",
         "lotteryId": "megaMillions",
         "currency": "USD",
-        "jackpot": 463,
+        "jackpot": null,
         "payoutTiers": [
           {
             "match": "5+1",
@@ -91576,8 +91576,8 @@
             "winners": 173668
           }
         ],
-        "source": "Mega Millions",
-        "sourceUrl": "https://www.megamillions.com/Winning-Numbers/Previous-Drawings/Previous-Drawing-Page.aspx?date=2026-10-30"
+        "source": "NY Open Data / Mega Millions",
+        "sourceUrl": "https://www.megamillions.com/winning-numbers/previous-drawings"
       },
       {
         "date": "2026-10-27",
