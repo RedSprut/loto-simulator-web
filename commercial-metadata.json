@@ -373,7 +373,7 @@
       "freeDraws": 30
     },
     "powerball": {
-      "availableDraws": 2041,
+      "availableDraws": 2042,
       "freeDraws": 30
     },
     "megaMillions": {
@@ -393,7 +393,7 @@
       "freeDraws": 8
     },
     "powerballAustralia": {
-      "availableDraws": 1596,
+      "availableDraws": 1597,
       "freeDraws": 10
     }
   }

@@ -15,32 +15,32 @@
     "powerballAustralia": 10
   },
   "snapshot": {
-    "generatedAt": "2026-12-24T03:47:26.739Z",
-    "sourceFetchedAt": "2026-12-24T03:47:26.739Z",
+    "generatedAt": "2026-12-24T11:29:08.947Z",
+    "sourceFetchedAt": "2026-12-24T11:29:08.947Z",
     "updaterVersion": "update-results-db@2.0",
-    "snapshotVersion": "4ca831fa5e7d584d",
+    "snapshotVersion": "17fb8aa5ef6379a9",
     "updatedAt": "2026-12-24",
     "latestDrawByGame": {
       "lotto": "2026-12-19",
       "vikinglotto": "2026-12-23",
       "eurojackpot": "2026-12-22",
-      "powerball": "2026-12-21",
+      "powerball": "2026-12-23",
       "megaMillions": "2026-12-22",
       "euroMillions": "2026-12-22",
       "superEnalotto": "2026-12-22",
       "lottoMax": "2026-12-22",
-      "powerballAustralia": "2026-12-17"
+      "powerballAustralia": "2026-12-24"
     },
     "recordCountByGame": {
       "lotto": 614,
       "vikinglotto": 290,
       "eurojackpot": 496,
-      "powerball": 1449,
+      "powerball": 1450,
       "megaMillions": 179,
       "euroMillions": 1069,
       "superEnalotto": 4324,
       "lottoMax": 73,
-      "powerballAustralia": 453
+      "powerballAustralia": 454
     },
     "sourceStatusByGame": {
       "lotto": {
@@ -64,8 +64,8 @@
       "powerball": {
         "status": "ok",
         "source": "NY Open Data / Powerball",
-        "fetched": 2041,
-        "merged": 1449
+        "fetched": 2042,
+        "merged": 1450
       },
       "megaMillions": {
         "status": "ok",
@@ -94,8 +94,8 @@
       "powerballAustralia": {
         "status": "ok",
         "source": "Australia National Lottery / The Lott",
-        "fetched": 1596,
-        "merged": 453
+        "fetched": 1597,
+        "merged": 454
       }
     },
     "validationStatus": "ok"
@@ -5623,6 +5623,83 @@
     ],
     "powerball": [
       {
+        "date": "2026-12-23",
+        "main": [
+          31,
+          41,
+          46,
+          55,
+          64
+        ],
+        "bonus": [
+          19
+        ],
+        "jackpot": 94,
+        "lotteryId": "powerball",
+        "source": "Powerball",
+        "sourceUrl": "https://www.powerball.com/draw-result?date=2026-12-23&gc=powerball",
+        "drawId": "2026-12-23T00:00:00.000",
+        "payoutTiers": [
+          {
+            "match": "5+1",
+            "label": "5+1",
+            "prizeAmount": 94000000,
+            "winners": 0
+          },
+          {
+            "match": "5+0",
+            "label": "5+0",
+            "prizeAmount": 1000000,
+            "winners": 0
+          },
+          {
+            "match": "4+1",
+            "label": "4+1",
+            "prizeAmount": 50000,
+            "winners": 8
+          },
+          {
+            "match": "4+0",
+            "label": "4+0",
+            "prizeAmount": 100,
+            "winners": 213
+          },
+          {
+            "match": "3+1",
+            "label": "3+1",
+            "prizeAmount": 100,
+            "winners": 657
+          },
+          {
+            "match": "3+0",
+            "label": "3+0",
+            "prizeAmount": 7,
+            "winners": 15768
+          },
+          {
+            "match": "2+1",
+            "label": "2+1",
+            "prizeAmount": 7,
+            "winners": 13597
+          },
+          {
+            "match": "1+1",
+            "label": "1+1",
+            "prizeAmount": 4,
+            "winners": 109301
+          },
+          {
+            "match": "0+1",
+            "label": "0+1",
+            "prizeAmount": 4,
+            "winners": 283320
+          }
+        ],
+        "currency": "USD",
+        "ruleVersion": "powerball-69-26",
+        "ruleEra": "current"
+      },
+      {
         "date": "2026-12-21",
         "main": [
           3,
@@ -6712,10 +6789,10 @@
         "bonus": [
           12
         ],
-        "jackpot": 93,
+        "jackpot": null,
         "lotteryId": "powerball",
-        "source": "Powerball",
-        "sourceUrl": "https://www.powerball.com/draw-result?date=2026-11-18&gc=powerball",
+        "source": "NY Open Data / Powerball",
+        "sourceUrl": "https://www.powerball.com/previous-results",
         "drawId": "2026-11-18T00:00:00.000",
         "payoutTiers": [
           {
@@ -7849,83 +7926,6 @@
             "label": "0+1",
             "prizeAmount": 4,
             "winners": 646525
-          }
-        ],
-        "currency": "USD",
-        "ruleVersion": "powerball-69-26",
-        "ruleEra": "current"
-      },
-      {
-        "date": "2026-10-14",
-        "main": [
-          3,
-          34,
-          37,
-          42,
-          46
-        ],
-        "bonus": [
-          20
-        ],
-        "jackpot": null,
-        "lotteryId": "powerball",
-        "source": "NY Open Data / Powerball",
-        "sourceUrl": "https://www.powerball.com/previous-results",
-        "drawId": "2026-10-14T00:00:00.000",
-        "payoutTiers": [
-          {
-            "match": "5+1",
-            "label": "5+1",
-            "prizeAmount": 566000000,
-            "winners": 0
-          },
-          {
-            "match": "5+0",
-            "label": "5+0",
-            "prizeAmount": 1000000,
-            "winners": 1
-          },
-          {
-            "match": "4+1",
-            "label": "4+1",
-            "prizeAmount": 50000,
-            "winners": 15
-          },
-          {
-            "match": "4+0",
-            "label": "4+0",
-            "prizeAmount": 100,
-            "winners": 422
-          },
-          {
-            "match": "3+1",
-            "label": "3+1",
-            "prizeAmount": 100,
-            "winners": 986
-          },
-          {
-            "match": "3+0",
-            "label": "3+0",
-            "prizeAmount": 7,
-            "winners": 26321
-          },
-          {
-            "match": "2+1",
-            "label": "2+1",
-            "prizeAmount": 7,
-            "winners": 20731
-          },
-          {
-            "match": "1+1",
-            "label": "1+1",
-            "prizeAmount": 4,
-            "winners": 162026
-          },
-          {
-            "match": "0+1",
-            "label": "0+1",
-            "prizeAmount": 4,
-            "winners": 394722
           }
         ],
         "currency": "USD",
@@ -15970,6 +15970,87 @@
     ],
     "powerballAustralia": [
       {
+        "date": "2026-12-24",
+        "main": [
+          4,
+          7,
+          8,
+          9,
+          12,
+          18,
+          28
+        ],
+        "bonus": [
+          12
+        ],
+        "jackpot": 30,
+        "lotteryId": "powerballAustralia",
+        "source": "The Lott",
+        "sourceUrl": "https://www.thelott.com/powerball/results",
+        "drawId": 1597,
+        "currency": "AUD",
+        "payoutTiers": [
+          {
+            "match": "7+1",
+            "label": "Division 1",
+            "prizeAmount": 0,
+            "winners": 0
+          },
+          {
+            "match": "7+0",
+            "label": "Division 2",
+            "prizeAmount": 255698.2,
+            "winners": 3
+          },
+          {
+            "match": "6+1",
+            "label": "Division 3",
+            "prizeAmount": 9583.6,
+            "winners": 99
+          },
+          {
+            "match": "6+0",
+            "label": "Division 4",
+            "prizeAmount": 487.15,
+            "winners": 1699
+          },
+          {
+            "match": "5+1",
+            "label": "Division 5",
+            "prizeAmount": 168.35,
+            "winners": 3717
+          },
+          {
+            "match": "4+1",
+            "label": "Division 6",
+            "prizeAmount": 77.4,
+            "winners": 50321
+          },
+          {
+            "match": "5+0",
+            "label": "Division 7",
+            "prizeAmount": 45.15,
+            "winners": 67061
+          },
+          {
+            "match": "3+1",
+            "label": "Division 8",
+            "prizeAmount": 22.1,
+            "winners": 292444
+          },
+          {
+            "match": "2+1",
+            "label": "Division 9",
+            "prizeAmount": 13.9,
+            "winners": 798794
+          }
+        ],
+        "jackpotRolledOver": true,
+        "jackpotRolledOverTo": 1598,
+        "ruleVersion": "powerballau-7-35",
+        "ruleEra": "current"
+      },
+      {
         "date": "2026-12-17",
         "main": [
           9,
@@ -16695,85 +16776,6 @@
         "ruleEra": "current",
         "jackpotRolledOver": true,
         "jackpotRolledOverTo": 1589
-      },
-      {
-        "date": "2026-10-15",
-        "main": [
-          3,
-          14,
-          15,
-          24,
-          27,
-          30,
-          32
-        ],
-        "bonus": [
-          16
-        ],
-        "jackpot": 100,
-        "lotteryId": "powerballAustralia",
-        "source": "The Lott",
-        "sourceUrl": "https://www.thelott.com/powerball/results",
-        "drawId": 1587,
-        "currency": "AUD",
-        "payoutTiers": [
-          {
-            "match": "7+1",
-            "label": "Division 1",
-            "prizeAmount": 100000000,
-            "winners": 1
-          },
-          {
-            "match": "7+0",
-            "label": "Division 2",
-            "prizeAmount": 172306.45,
-            "winners": 12
-          },
-          {
-            "match": "6+1",
-            "label": "Division 3",
-            "prizeAmount": 13749.4,
-            "winners": 186
-          },
-          {
-            "match": "6+0",
-            "label": "Division 4",
-            "prizeAmount": 619.85,
-            "winners": 3599
-          },
-          {
-            "match": "5+1",
-            "label": "Division 5",
-            "prizeAmount": 218.9,
-            "winners": 7706
-          },
-          {
-            "match": "4+1",
-            "label": "Division 6",
-            "prizeAmount": 93.6,
-            "winners": 112221
-          },
-          {
-            "match": "5+0",
-            "label": "Division 7",
-            "prizeAmount": 54.95,
-            "winners": 148546
-          },
-          {
-            "match": "3+1",
-            "label": "Division 8",
-            "prizeAmount": 24.55,
-            "winners": 708527
-          },
-          {
-            "match": "2+1",
-            "label": "Division 9",
-            "prizeAmount": 14.5,
-            "winners": 2063843
-          }
-        ],
-        "ruleVersion": "powerballau-7-35",
-        "ruleEra": "current"
       }
     ]
   }
