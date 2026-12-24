@@ -109592,6 +109592,52 @@
     ],
     "superEnalotto": [
       {
+        "date": "2026-12-24",
+        "lotteryId": "superEnalotto",
+        "currency": "EUR",
+        "jackpot": 72.6,
+        "payoutTiers": [
+          {
+            "match": "6",
+            "label": "Match 6",
+            "prizeAmount": 72557987.3,
+            "winners": 0
+          },
+          {
+            "match": "5+1",
+            "label": "Match 5 + Jolly",
+            "prizeAmount": 0,
+            "winners": 0
+          },
+          {
+            "match": "5+0",
+            "label": "Match 5",
+            "prizeAmount": 99149.59,
+            "winners": 2
+          },
+          {
+            "match": "4",
+            "label": "Match 4",
+            "prizeAmount": 418.12,
+            "winners": 481
+          },
+          {
+            "match": "3",
+            "label": "Match 3",
+            "prizeAmount": 35.07,
+            "winners": 17308
+          },
+          {
+            "match": "2",
+            "label": "Match 2",
+            "prizeAmount": 6.55,
+            "winners": 288218
+          }
+        ],
+        "source": "SuperEnalotto.net",
+        "sourceUrl": "https://www.superenalotto.net/en/results/24-12-2026"
+      },
+      {
         "date": "2026-12-22",
         "lotteryId": "superEnalotto",
         "currency": "EUR",
@@ -110239,7 +110285,7 @@
         "date": "2026-11-28",
         "lotteryId": "superEnalotto",
         "currency": "EUR",
-        "jackpot": 60.5,
+        "jackpot": null,
         "payoutTiers": [
           {
             "match": "6",
@@ -110278,8 +110324,8 @@
             "winners": 325438
           }
         ],
-        "source": "SuperEnalotto.net",
-        "sourceUrl": "https://www.superenalotto.net/en/results/28-11-2026"
+        "source": "National-Lottery.com / SuperEnalotto",
+        "sourceUrl": "https://www.national-lottery.com/superenalotto/results/2026-archive"
       },
       {
         "date": "2026-11-27",
