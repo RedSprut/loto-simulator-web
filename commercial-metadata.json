@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "freeRecentDrawsByGame": {
     "lotto": 15,
     "vikinglotto": 15,
@@ -365,7 +365,7 @@
       "freeDraws": 15
     },
     "vikinglotto": {
-      "availableDraws": 774,
+      "availableDraws": 775,
       "freeDraws": 15
     },
     "eurojackpot": {
