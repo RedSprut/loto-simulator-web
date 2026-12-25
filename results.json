@@ -15,15 +15,15 @@
     "powerballAustralia": 10
   },
   "snapshot": {
-    "generatedAt": "2026-12-25T21:05:25.938Z",
-    "sourceFetchedAt": "2026-12-25T21:05:25.938Z",
+    "generatedAt": "2026-12-25T21:25:13.619Z",
+    "sourceFetchedAt": "2026-12-25T21:25:13.619Z",
     "updaterVersion": "update-results-db@2.0",
-    "snapshotVersion": "422fe5e012118f80",
+    "snapshotVersion": "fa04fb14c9421a55",
     "updatedAt": "2026-12-25",
     "latestDrawByGame": {
       "lotto": "2026-12-19",
       "vikinglotto": "2026-12-23",
-      "eurojackpot": "2026-12-22",
+      "eurojackpot": "2026-12-25",
       "powerball": "2026-12-23",
       "megaMillions": "2026-12-22",
       "euroMillions": "2026-12-25",
@@ -34,7 +34,7 @@
     "recordCountByGame": {
       "lotto": 614,
       "vikinglotto": 290,
-      "eurojackpot": 496,
+      "eurojackpot": 497,
       "powerball": 1450,
       "megaMillions": 179,
       "euroMillions": 1070,
@@ -58,8 +58,8 @@
       "eurojackpot": {
         "status": "ok",
         "source": "Euro-Jackpot.net",
-        "fetched": 1018,
-        "merged": 496
+        "fetched": 1019,
+        "merged": 497
       },
       "powerball": {
         "status": "ok",
@@ -2710,6 +2710,103 @@
       }
     ],
     "eurojackpot": [
+      {
+        "date": "2026-12-25",
+        "main": [
+          8,
+          29,
+          34,
+          44,
+          49
+        ],
+        "bonus": [
+          2,
+          6
+        ],
+        "jackpot": 839.4,
+        "lotteryId": "eurojackpot",
+        "source": "Norsk Tipping",
+        "sourceUrl": "https://www.norsk-tipping.no/lotteri/eurojackpot/resultater",
+        "drawId": 249,
+        "currency": "NOK",
+        "payoutTiers": [
+          {
+            "match": "5+2",
+            "label": "5+2",
+            "prizeAmount": 0,
+            "winners": 0
+          },
+          {
+            "match": "5+1",
+            "label": "5+1",
+            "prizeAmount": 24199980,
+            "winners": 1
+          },
+          {
+            "match": "5+0",
+            "label": "5+0",
+            "prizeAmount": 3411915,
+            "winners": 4
+          },
+          {
+            "match": "4+2",
+            "label": "4+2",
+            "prizeAmount": 62530,
+            "winners": 36
+          },
+          {
+            "match": "4+1",
+            "label": "4+1",
+            "prizeAmount": 3750,
+            "winners": 750
+          },
+          {
+            "match": "3+2",
+            "label": "3+2",
+            "prizeAmount": 1720,
+            "winners": 1798
+          },
+          {
+            "match": "4+0",
+            "label": "4+0",
+            "prizeAmount": 1315,
+            "winners": 1710
+          },
+          {
+            "match": "2+2",
+            "label": "2+2",
+            "prizeAmount": 265,
+            "winners": 26494
+          },
+          {
+            "match": "3+1",
+            "label": "3+1",
+            "prizeAmount": 230,
+            "winners": 34291
+          },
+          {
+            "match": "3+0",
+            "label": "3+0",
+            "prizeAmount": 190,
+            "winners": 77742
+          },
+          {
+            "match": "1+2",
+            "label": "1+2",
+            "prizeAmount": 125,
+            "winners": 150161
+          },
+          {
+            "match": "2+1",
+            "label": "2+1",
+            "prizeAmount": 105,
+            "winners": 517880
+          }
+        ],
+        "drawName": "EJP2022F-25.12.2026 22:00",
+        "ruleVersion": "eurojackpot-2-12",
+        "ruleEra": "current"
+      },
       {
         "date": "2026-12-22",
         "main": [
@@ -5520,103 +5617,6 @@
           }
         ],
         "drawName": "EJP2022T-15.09.2026 22:00",
-        "ruleVersion": "eurojackpot-2-12",
-        "ruleEra": "current"
-      },
-      {
-        "date": "2026-09-11",
-        "main": [
-          14,
-          21,
-          35,
-          37,
-          49
-        ],
-        "bonus": [
-          1,
-          12
-        ],
-        "jackpot": 517.5,
-        "lotteryId": "eurojackpot",
-        "source": "Norsk Tipping",
-        "sourceUrl": "https://www.norsk-tipping.no/lotteri/eurojackpot/resultater",
-        "drawId": 234,
-        "currency": "NOK",
-        "payoutTiers": [
-          {
-            "match": "5+2",
-            "label": "5+2",
-            "prizeAmount": 0,
-            "winners": 0
-          },
-          {
-            "match": "5+1",
-            "label": "5+1",
-            "prizeAmount": 11002015,
-            "winners": 5
-          },
-          {
-            "match": "5+0",
-            "label": "5+0",
-            "prizeAmount": 1164440,
-            "winners": 10
-          },
-          {
-            "match": "4+2",
-            "label": "4+2",
-            "prizeAmount": 54875,
-            "winners": 35
-          },
-          {
-            "match": "4+1",
-            "label": "4+1",
-            "prizeAmount": 3720,
-            "winners": 645
-          },
-          {
-            "match": "3+2",
-            "label": "3+2",
-            "prizeAmount": 2005,
-            "winners": 1315
-          },
-          {
-            "match": "4+0",
-            "label": "4+0",
-            "prizeAmount": 935,
-            "winners": 2047
-          },
-          {
-            "match": "2+2",
-            "label": "2+2",
-            "prizeAmount": 355,
-            "winners": 17100
-          },
-          {
-            "match": "3+1",
-            "label": "3+1",
-            "prizeAmount": 250,
-            "winners": 27039
-          },
-          {
-            "match": "3+0",
-            "label": "3+0",
-            "prizeAmount": 165,
-            "winners": 82709
-          },
-          {
-            "match": "1+2",
-            "label": "1+2",
-            "prizeAmount": 165,
-            "winners": 90827
-          },
-          {
-            "match": "2+1",
-            "label": "2+1",
-            "prizeAmount": 130,
-            "winners": 371923
-          }
-        ],
-        "drawName": "EJP2022F-11.09.2026 22:00",
         "ruleVersion": "eurojackpot-2-12",
         "ruleEra": "current"
       }
