@@ -15,10 +15,10 @@
     "powerballAustralia": 10
   },
   "snapshot": {
-    "generatedAt": "2026-12-25T20:49:56.826Z",
-    "sourceFetchedAt": "2026-12-25T20:49:56.826Z",
+    "generatedAt": "2026-12-25T21:05:25.938Z",
+    "sourceFetchedAt": "2026-12-25T21:05:25.938Z",
     "updaterVersion": "update-results-db@2.0",
-    "snapshotVersion": "b7cd6b241c7debfd",
+    "snapshotVersion": "422fe5e012118f80",
     "updatedAt": "2026-12-25",
     "latestDrawByGame": {
       "lotto": "2026-12-19",
@@ -26,7 +26,7 @@
       "eurojackpot": "2026-12-22",
       "powerball": "2026-12-23",
       "megaMillions": "2026-12-22",
-      "euroMillions": "2026-12-22",
+      "euroMillions": "2026-12-25",
       "superEnalotto": "2026-12-24",
       "lottoMax": "2026-12-22",
       "powerballAustralia": "2026-12-24"
@@ -37,7 +37,7 @@
       "eurojackpot": 496,
       "powerball": 1450,
       "megaMillions": 179,
-      "euroMillions": 1069,
+      "euroMillions": 1070,
       "superEnalotto": 4325,
       "lottoMax": 73,
       "powerballAustralia": 454
@@ -76,8 +76,8 @@
       "euroMillions": {
         "status": "ok",
         "source": "Euro-Millions.com",
-        "fetched": 2009,
-        "merged": 1069
+        "fetched": 2010,
+        "merged": 1070
       },
       "superEnalotto": {
         "status": "ok",
@@ -8861,6 +8861,108 @@
     ],
     "euroMillions": [
       {
+        "date": "2026-12-25",
+        "main": [
+          7,
+          16,
+          27,
+          39,
+          41
+        ],
+        "bonus": [
+          1,
+          3
+        ],
+        "jackpot": 53.9,
+        "lotteryId": "euroMillions",
+        "source": "Lottery.ie",
+        "sourceUrl": "https://www.lottery.ie/results/euromillions/history",
+        "drawId": null,
+        "payoutTiers": [
+          {
+            "match": "5+2",
+            "label": "5+2",
+            "prizeAmount": 53926034,
+            "winners": 1
+          },
+          {
+            "match": "5+1",
+            "label": "5+1",
+            "prizeAmount": 189425,
+            "winners": 4
+          },
+          {
+            "match": "5+0",
+            "label": "5+0",
+            "prizeAmount": 12649,
+            "winners": 14
+          },
+          {
+            "match": "4+2",
+            "label": "4+2",
+            "prizeAmount": 1313,
+            "winners": 42
+          },
+          {
+            "match": "4+1",
+            "label": "4+1",
+            "prizeAmount": 99,
+            "winners": 1028
+          },
+          {
+            "match": "3+2",
+            "label": "3+2",
+            "prizeAmount": 62,
+            "winners": 1746
+          },
+          {
+            "match": "4+0",
+            "label": "4+0",
+            "prizeAmount": 33,
+            "winners": 2299
+          },
+          {
+            "match": "2+2",
+            "label": "2+2",
+            "prizeAmount": 15,
+            "winners": 25080
+          },
+          {
+            "match": "3+1",
+            "label": "3+1",
+            "prizeAmount": 11,
+            "winners": 39605
+          },
+          {
+            "match": "3+0",
+            "label": "3+0",
+            "prizeAmount": 9,
+            "winners": 89945
+          },
+          {
+            "match": "1+2",
+            "label": "1+2",
+            "prizeAmount": 7,
+            "winners": 133925
+          },
+          {
+            "match": "2+1",
+            "label": "2+1",
+            "prizeAmount": 5,
+            "winners": 555933
+          },
+          {
+            "match": "2+0",
+            "label": "2+0",
+            "prizeAmount": 4,
+            "winners": 1236937
+          }
+        ],
+        "currency": "EUR",
+        "ruleVersion": "euromillions-2-12",
+        "ruleEra": "current"
+      },
+      {
         "date": "2026-12-22",
         "main": [
           3,
@@ -10301,10 +10403,10 @@
           5,
           8
         ],
-        "jackpot": 98.8,
+        "jackpot": null,
         "lotteryId": "euroMillions",
-        "source": "Lottery.ie",
-        "sourceUrl": "https://www.lottery.ie/results/euromillions/history",
+        "source": "Euro-Millions.com",
+        "sourceUrl": "https://www.euro-millions.com/results-history-2026",
         "drawId": null,
         "payoutTiers": [
           {
@@ -13870,27 +13972,6 @@
         "bonus": [
           1,
           2
-        ],
-        "jackpot": null,
-        "lotteryId": "euroMillions",
-        "source": "Euro-Millions.com",
-        "sourceUrl": "https://www.euro-millions.com/results-history-2026",
-        "drawId": null,
-        "ruleVersion": "euromillions-2-12",
-        "ruleEra": "current"
-      },
-      {
-        "date": "2026-06-30",
-        "main": [
-          1,
-          8,
-          37,
-          44,
-          48
-        ],
-        "bonus": [
-          2,
-          6
         ],
         "jackpot": null,
         "lotteryId": "euroMillions",
