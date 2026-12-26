@@ -15,13 +15,13 @@
     "powerballAustralia": 10
   },
   "snapshot": {
-    "generatedAt": "2026-12-26T12:45:19.461Z",
-    "sourceFetchedAt": "2026-12-26T12:45:19.461Z",
+    "generatedAt": "2026-12-26T19:10:06.533Z",
+    "sourceFetchedAt": "2026-12-26T19:10:06.533Z",
     "updaterVersion": "update-results-db@2.0",
-    "snapshotVersion": "ead905bdc90a8a38",
+    "snapshotVersion": "f883620bf61d3836",
     "updatedAt": "2026-12-26",
     "latestDrawByGame": {
-      "lotto": "2026-12-19",
+      "lotto": "2026-12-26",
       "vikinglotto": "2026-12-23",
       "eurojackpot": "2026-12-25",
       "powerball": "2026-12-23",
@@ -32,7 +32,7 @@
       "powerballAustralia": "2026-12-24"
     },
     "recordCountByGame": {
-      "lotto": 614,
+      "lotto": 615,
       "vikinglotto": 290,
       "eurojackpot": 497,
       "powerball": 1450,
@@ -46,8 +46,8 @@
       "lotto": {
         "status": "ok",
         "source": "Norsk Tipping",
-        "fetched": 781,
-        "merged": 614
+        "fetched": 782,
+        "merged": 615
       },
       "vikinglotto": {
         "status": "ok",
@@ -940,6 +940,62 @@
   "games": {
     "lotto": [
       {
+        "date": "2026-12-26",
+        "main": [
+          2,
+          6,
+          10,
+          12,
+          24,
+          27,
+          31
+        ],
+        "bonus": [
+          29
+        ],
+        "jackpot": 14.2,
+        "lotteryId": "lotto",
+        "source": "Norsk Tipping",
+        "sourceUrl": "https://www.norsk-tipping.no/lotteri/lotto/resultater",
+        "drawId": 1599,
+        "currency": "NOK",
+        "payoutTiers": [
+          {
+            "match": "7",
+            "label": "7 rette",
+            "prizeAmount": 14205610,
+            "winners": 1
+          },
+          {
+            "match": "6+1",
+            "label": "6 + 1 rette",
+            "prizeAmount": 74250,
+            "winners": 27
+          },
+          {
+            "match": "6",
+            "label": "6 rette",
+            "prizeAmount": 3435,
+            "winners": 611
+          },
+          {
+            "match": "5",
+            "label": "5 rette",
+            "prizeAmount": 95,
+            "winners": 23223
+          },
+          {
+            "match": "4",
+            "label": "4 rette",
+            "prizeAmount": 45,
+            "winners": 310954
+          }
+        ],
+        "drawName": "LOTTO-26.12.2026 18:30",
+        "ruleVersion": "lotto-7-34-1",
+        "ruleEra": "current"
+      },
+      {
         "date": "2026-12-19",
         "main": [
           5,
@@ -1726,68 +1782,6 @@
           }
         ],
         "drawName": "LOTTO-19.09.2026 18:30",
-        "ruleVersion": "lotto-7-34-1",
-        "ruleEra": "current"
-      },
-      {
-        "date": "2026-09-12",
-        "main": [
-          3,
-          5,
-          8,
-          10,
-          22,
-          23,
-          30
-        ],
-        "bonus": [
-          27
-        ],
-        "jackpot": 3.3,
-        "lotteryId": "lotto",
-        "source": "Norsk Tipping",
-        "sourceUrl": "https://www.norsk-tipping.no/lotteri/lotto/resultater",
-        "drawId": 1584,
-        "currency": "NOK",
-        "payoutTiers": [
-          {
-            "match": "7",
-            "label": "7 rette",
-            "prizeAmount": 3268960,
-            "winners": 5
-          },
-          {
-            "match": "6+1",
-            "label": "6 + 1 rette",
-            "prizeAmount": 115335,
-            "winners": 20
-          },
-          {
-            "match": "6",
-            "label": "6 rette",
-            "prizeAmount": 3425,
-            "winners": 705
-          },
-          {
-            "match": "5",
-            "label": "5 rette",
-            "prizeAmount": 95,
-            "winners": 26588
-          },
-          {
-            "match": "4",
-            "label": "4 rette",
-            "prizeAmount": 45,
-            "winners": 354255
-          },
-          {
-            "match": "supertrekning",
-            "label": "Supertrekning",
-            "prizeAmount": 1000000,
-            "winners": 33
-          }
-        ],
-        "drawName": "LOTTO-12.09.2026 18:30",
         "ruleVersion": "lotto-7-34-1",
         "ruleEra": "current"
       }
