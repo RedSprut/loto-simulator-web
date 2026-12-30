@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "generatedBy": "Lotto Simulator secure public bundle",
   "rulesMode": "recent-free-only",
   "freeRecentDrawsByGame": {
@@ -15,31 +15,31 @@
     "powerballAustralia": 10
   },
   "snapshot": {
-    "generatedAt": "2026-12-29T11:28:43.418Z",
-    "sourceFetchedAt": "2026-12-29T11:28:43.418Z",
+    "generatedAt": "2026-12-30T13:42:44.807Z",
+    "sourceFetchedAt": "2026-12-30T13:42:44.807Z",
     "updaterVersion": "update-results-db@2.0",
-    "snapshotVersion": "dcdb3b346d875a05",
-    "updatedAt": "2026-12-29",
+    "snapshotVersion": "c3e40ccd5b0998fc",
+    "updatedAt": "2026-12-30",
     "latestDrawByGame": {
       "lotto": "2026-12-26",
       "vikinglotto": "2026-12-23",
-      "eurojackpot": "2026-12-25",
+      "eurojackpot": "2026-12-29",
       "powerball": "2026-12-28",
-      "megaMillions": "2026-12-25",
-      "euroMillions": "2026-12-25",
-      "superEnalotto": "2026-12-24",
-      "lottoMax": "2026-12-25",
+      "megaMillions": "2026-12-29",
+      "euroMillions": "2026-12-29",
+      "superEnalotto": "2026-12-29",
+      "lottoMax": "2026-12-29",
       "powerballAustralia": "2026-12-24"
     },
     "recordCountByGame": {
       "lotto": 615,
       "vikinglotto": 290,
-      "eurojackpot": 497,
+      "eurojackpot": 498,
       "powerball": 1452,
-      "megaMillions": 180,
-      "euroMillions": 1070,
-      "superEnalotto": 4325,
-      "lottoMax": 74,
+      "megaMillions": 181,
+      "euroMillions": 1071,
+      "superEnalotto": 4327,
+      "lottoMax": 75,
       "powerballAustralia": 454
     },
     "sourceStatusByGame": {
@@ -58,8 +58,8 @@
       "eurojackpot": {
         "status": "ok",
         "source": "Euro-Jackpot.net",
-        "fetched": 1019,
-        "merged": 497
+        "fetched": 1020,
+        "merged": 498
       },
       "powerball": {
         "status": "ok",
@@ -70,26 +70,26 @@
       "megaMillions": {
         "status": "ok",
         "source": "NY Open Data / Mega Millions",
-        "fetched": 2569,
-        "merged": 180
+        "fetched": 2570,
+        "merged": 181
       },
       "euroMillions": {
         "status": "ok",
         "source": "Euro-Millions.com",
-        "fetched": 2010,
-        "merged": 1070
+        "fetched": 2011,
+        "merged": 1071
       },
       "superEnalotto": {
         "status": "ok",
         "source": "National-Lottery.com / Lottologia",
-        "fetched": 4325,
-        "merged": 4325
+        "fetched": 4327,
+        "merged": 4327
       },
       "lottoMax": {
         "status": "ok",
         "source": "WCLC",
-        "fetched": 207,
-        "merged": 74
+        "fetched": 208,
+        "merged": 75
       },
       "powerballAustralia": {
         "status": "ok",
@@ -2704,6 +2704,103 @@
       }
     ],
     "eurojackpot": [
+      {
+        "date": "2026-12-29",
+        "main": [
+          6,
+          7,
+          21,
+          35,
+          47
+        ],
+        "bonus": [
+          4,
+          12
+        ],
+        "jackpot": 989.8,
+        "lotteryId": "eurojackpot",
+        "source": "Norsk Tipping",
+        "sourceUrl": "https://www.norsk-tipping.no/lotteri/eurojackpot/resultater",
+        "drawId": 249,
+        "currency": "NOK",
+        "payoutTiers": [
+          {
+            "match": "5+2",
+            "label": "5+2",
+            "prizeAmount": 0,
+            "winners": 0
+          },
+          {
+            "match": "5+1",
+            "label": "5+1",
+            "prizeAmount": 29300800,
+            "winners": 2
+          },
+          {
+            "match": "5+0",
+            "label": "5+0",
+            "prizeAmount": 1915310,
+            "winners": 7
+          },
+          {
+            "match": "4+2",
+            "label": "4+2",
+            "prizeAmount": 69105,
+            "winners": 32
+          },
+          {
+            "match": "4+1",
+            "label": "4+1",
+            "prizeAmount": 3110,
+            "winners": 888
+          },
+          {
+            "match": "3+2",
+            "label": "3+2",
+            "prizeAmount": 1915,
+            "winners": 1587
+          },
+          {
+            "match": "4+0",
+            "label": "4+0",
+            "prizeAmount": 1060,
+            "winners": 2081
+          },
+          {
+            "match": "2+2",
+            "label": "2+2",
+            "prizeAmount": 310,
+            "winners": 22429
+          },
+          {
+            "match": "3+1",
+            "label": "3+1",
+            "prizeAmount": 215,
+            "winners": 36147
+          },
+          {
+            "match": "3+0",
+            "label": "3+0",
+            "prizeAmount": 160,
+            "winners": 90289
+          },
+          {
+            "match": "1+2",
+            "label": "1+2",
+            "prizeAmount": 155,
+            "winners": 116294
+          },
+          {
+            "match": "2+1",
+            "label": "2+1",
+            "prizeAmount": 105,
+            "winners": 519470
+          }
+        ],
+        "drawName": "EJP2022T-29.12.2026 22:00",
+        "ruleVersion": "eurojackpot-2-12",
+        "ruleEra": "current"
+      },
       {
         "date": "2026-12-25",
         "main": [
@@ -5516,103 +5613,6 @@
         "drawName": "EJP2022F-18.09.2026 22:00",
         "ruleVersion": "eurojackpot-2-12",
         "ruleEra": "current"
-      },
-      {
-        "date": "2026-09-15",
-        "main": [
-          5,
-          6,
-          10,
-          27,
-          42
-        ],
-        "bonus": [
-          1,
-          8
-        ],
-        "jackpot": 636.3,
-        "lotteryId": "eurojackpot",
-        "source": "Norsk Tipping",
-        "sourceUrl": "https://www.norsk-tipping.no/lotteri/eurojackpot/resultater",
-        "drawId": 234,
-        "currency": "NOK",
-        "payoutTiers": [
-          {
-            "match": "5+2",
-            "label": "5+2",
-            "prizeAmount": 0,
-            "winners": 0
-          },
-          {
-            "match": "5+1",
-            "label": "5+1",
-            "prizeAmount": 8017590,
-            "winners": 2
-          },
-          {
-            "match": "5+0",
-            "label": "5+0",
-            "prizeAmount": 2260770,
-            "winners": 4
-          },
-          {
-            "match": "4+2",
-            "label": "4+2",
-            "prizeAmount": 64850,
-            "winners": 23
-          },
-          {
-            "match": "4+1",
-            "label": "4+1",
-            "prizeAmount": 3670,
-            "winners": 508
-          },
-          {
-            "match": "3+2",
-            "label": "3+2",
-            "prizeAmount": 1600,
-            "winners": 1281
-          },
-          {
-            "match": "4+0",
-            "label": "4+0",
-            "prizeAmount": 1215,
-            "winners": 1226
-          },
-          {
-            "match": "2+2",
-            "label": "2+2",
-            "prizeAmount": 270,
-            "winners": 17392
-          },
-          {
-            "match": "3+1",
-            "label": "3+1",
-            "prizeAmount": 205,
-            "winners": 25291
-          },
-          {
-            "match": "3+0",
-            "label": "3+0",
-            "prizeAmount": 170,
-            "winners": 58672
-          },
-          {
-            "match": "1+2",
-            "label": "1+2",
-            "prizeAmount": 140,
-            "winners": 87943
-          },
-          {
-            "match": "2+1",
-            "label": "2+1",
-            "prizeAmount": 100,
-            "winners": 359045
-          }
-        ],
-        "drawName": "EJP2022T-15.09.2026 22:00",
-        "ruleVersion": "eurojackpot-2-12",
-        "ruleEra": "current"
       }
     ],
     "powerball": [
@@ -7929,6 +7929,83 @@
     ],
     "megaMillions": [
       {
+        "date": "2026-12-29",
+        "main": [
+          2,
+          8,
+          28,
+          52,
+          55
+        ],
+        "bonus": [
+          5
+        ],
+        "jackpot": 100,
+        "lotteryId": "megaMillions",
+        "source": "Mega Millions",
+        "sourceUrl": "https://www.megamillions.com/Winning-Numbers/Previous-Drawings/Previous-Drawing-Page.aspx?date=2026-12-29",
+        "drawId": "2026-12-29T00:00:00.000",
+        "payoutTiers": [
+          {
+            "match": "5+1",
+            "label": "5+1",
+            "prizeAmount": 100000000,
+            "winners": 0
+          },
+          {
+            "match": "5+0",
+            "label": "5+0",
+            "prizeAmount": 2000000,
+            "winners": 0
+          },
+          {
+            "match": "4+1",
+            "label": "4+1",
+            "prizeAmount": 20000,
+            "winners": 5
+          },
+          {
+            "match": "4+0",
+            "label": "4+0",
+            "prizeAmount": 1000,
+            "winners": 125
+          },
+          {
+            "match": "3+1",
+            "label": "3+1",
+            "prizeAmount": 400,
+            "winners": 397
+          },
+          {
+            "match": "3+0",
+            "label": "3+0",
+            "prizeAmount": 20,
+            "winners": 8431
+          },
+          {
+            "match": "2+1",
+            "label": "2+1",
+            "prizeAmount": 20,
+            "winners": 8097
+          },
+          {
+            "match": "1+1",
+            "label": "1+1",
+            "prizeAmount": 14,
+            "winners": 59986
+          },
+          {
+            "match": "0+1",
+            "label": "0+1",
+            "prizeAmount": 10,
+            "winners": 137970
+          }
+        ],
+        "currency": "USD",
+        "ruleVersion": "mega-70-24",
+        "ruleEra": "current"
+      },
+      {
         "date": "2026-12-25",
         "main": [
           3,
@@ -8774,86 +8851,111 @@
         "currency": "USD",
         "ruleVersion": "mega-70-24",
         "ruleEra": "current"
-      },
+      }
+    ],
+    "euroMillions": [
       {
-        "date": "2026-11-17",
+        "date": "2026-12-29",
         "main": [
-          3,
-          10,
-          19,
-          28,
-          33
+          13,
+          26,
+          35,
+          36,
+          37
         ],
         "bonus": [
-          21
+          6,
+          10
         ],
-        "jackpot": 600,
-        "lotteryId": "megaMillions",
-        "source": "Mega Millions",
-        "sourceUrl": "https://www.megamillions.com/Winning-Numbers/Previous-Drawings/Previous-Drawing-Page.aspx?date=2026-11-17",
-        "drawId": "2026-11-17T00:00:00.000",
+        "jackpot": 17,
+        "lotteryId": "euroMillions",
+        "source": "Lottery.ie",
+        "sourceUrl": "https://www.lottery.ie/results/euromillions/history",
+        "drawId": null,
         "payoutTiers": [
+          {
+            "match": "5+2",
+            "label": "5+2",
+            "prizeAmount": 17000000,
+            "winners": 0
+          },
           {
             "match": "5+1",
             "label": "5+1",
-            "prizeAmount": 600000000,
-            "winners": 0
+            "prizeAmount": 266406,
+            "winners": 2
           },
           {
             "match": "5+0",
             "label": "5+0",
-            "prizeAmount": 2000000,
-            "winners": 1
+            "prizeAmount": 62263,
+            "winners": 2
+          },
+          {
+            "match": "4+2",
+            "label": "4+2",
+            "prizeAmount": 1763,
+            "winners": 22
           },
           {
             "match": "4+1",
             "label": "4+1",
-            "prizeAmount": 20000,
-            "winners": 10
+            "prizeAmount": 151,
+            "winners": 472
+          },
+          {
+            "match": "3+2",
+            "label": "3+2",
+            "prizeAmount": 69,
+            "winners": 1089
           },
           {
             "match": "4+0",
             "label": "4+0",
-            "prizeAmount": 1000,
-            "winners": 372
+            "prizeAmount": 48,
+            "winners": 1095
+          },
+          {
+            "match": "2+2",
+            "label": "2+2",
+            "prizeAmount": 16,
+            "winners": 16286
           },
           {
             "match": "3+1",
             "label": "3+1",
-            "prizeAmount": 400,
-            "winners": 735
+            "prizeAmount": 13,
+            "winners": 22066
           },
           {
             "match": "3+0",
             "label": "3+0",
-            "prizeAmount": 20,
-            "winners": 19186
+            "prizeAmount": 11,
+            "winners": 51358
+          },
+          {
+            "match": "1+2",
+            "label": "1+2",
+            "prizeAmount": 7,
+            "winners": 89580
           },
           {
             "match": "2+1",
             "label": "2+1",
-            "prizeAmount": 20,
-            "winners": 13497
+            "prizeAmount": 6,
+            "winners": 334913
           },
           {
-            "match": "1+1",
-            "label": "1+1",
-            "prizeAmount": 14,
-            "winners": 94464
-          },
-          {
-            "match": "0+1",
-            "label": "0+1",
-            "prizeAmount": 10,
-            "winners": 217498
+            "match": "2+0",
+            "label": "2+0",
+            "prizeAmount": 4,
+            "winners": 798207
           }
         ],
-        "currency": "USD",
-        "ruleVersion": "mega-70-24",
+        "currency": "EUR",
+        "ruleVersion": "euromillions-2-12",
         "ruleEra": "current"
-      }
-    ],
-    "euroMillions": [
+      },
       {
         "date": "2026-12-25",
         "main": [
@@ -10295,10 +10397,10 @@
           7,
           11
         ],
-        "jackpot": 130,
+        "jackpot": null,
         "lotteryId": "euroMillions",
-        "source": "Lottery.ie",
-        "sourceUrl": "https://www.lottery.ie/results/euromillions/history",
+        "source": "Euro-Millions.com",
+        "sourceUrl": "https://www.euro-millions.com/results-history-2026",
         "drawId": null,
         "payoutTiers": [
           {
@@ -13953,30 +14055,131 @@
           }
         ],
         "currency": "EUR"
-      },
-      {
-        "date": "2026-07-03",
-        "main": [
-          2,
-          12,
-          17,
-          25,
-          39
-        ],
-        "bonus": [
-          1,
-          2
-        ],
-        "jackpot": null,
-        "lotteryId": "euroMillions",
-        "source": "Euro-Millions.com",
-        "sourceUrl": "https://www.euro-millions.com/results-history-2026",
-        "drawId": null,
-        "ruleVersion": "euromillions-2-12",
-        "ruleEra": "current"
       }
     ],
     "superEnalotto": [
+      {
+        "date": "2026-12-29",
+        "main": [
+          18,
+          42,
+          57,
+          66,
+          73,
+          74
+        ],
+        "bonus": [
+          8
+        ],
+        "jackpot": 74.1,
+        "lotteryId": "superEnalotto",
+        "source": "SuperEnalotto.net",
+        "sourceUrl": "https://www.superenalotto.net/en/results/29-12-2026",
+        "drawId": null,
+        "superStar": 63,
+        "payoutTiers": [
+          {
+            "match": "6",
+            "label": "Match 6",
+            "prizeAmount": 74120740.25,
+            "winners": 0
+          },
+          {
+            "match": "5+1",
+            "label": "Match 5 + Jolly",
+            "prizeAmount": 0,
+            "winners": 0
+          },
+          {
+            "match": "5+0",
+            "label": "Match 5",
+            "prizeAmount": 38973.39,
+            "winners": 4
+          },
+          {
+            "match": "4",
+            "label": "Match 4",
+            "prizeAmount": 449.61,
+            "winners": 353
+          },
+          {
+            "match": "3",
+            "label": "Match 3",
+            "prizeAmount": 33.99,
+            "winners": 14058
+          },
+          {
+            "match": "2",
+            "label": "Match 2",
+            "prizeAmount": 6.2,
+            "winners": 239362
+          }
+        ],
+        "currency": "EUR",
+        "ruleVersion": "superenalotto-6-90",
+        "ruleEra": "current"
+      },
+      {
+        "date": "2026-12-28",
+        "main": [
+          10,
+          18,
+          60,
+          65,
+          85,
+          89
+        ],
+        "bonus": [
+          86
+        ],
+        "jackpot": 73.4,
+        "lotteryId": "superEnalotto",
+        "source": "SuperEnalotto.net",
+        "sourceUrl": "https://www.superenalotto.net/en/results/28-12-2026",
+        "drawId": null,
+        "superStar": 21,
+        "payoutTiers": [
+          {
+            "match": "6",
+            "label": "Match 6",
+            "prizeAmount": 73371655.93,
+            "winners": 0
+          },
+          {
+            "match": "5+1",
+            "label": "Match 5 + Jolly",
+            "prizeAmount": 0,
+            "winners": 0
+          },
+          {
+            "match": "5+0",
+            "label": "Match 5",
+            "prizeAmount": 27795.31,
+            "winners": 6
+          },
+          {
+            "match": "4",
+            "label": "Match 4",
+            "prizeAmount": 314.05,
+            "winners": 540
+          },
+          {
+            "match": "3",
+            "label": "Match 3",
+            "prizeAmount": 27.07,
+            "winners": 18873
+          },
+          {
+            "match": "2",
+            "label": "Match 2",
+            "prizeAmount": 5.13,
+            "winners": 309445
+          }
+        ],
+        "currency": "EUR",
+        "ruleVersion": "superenalotto-6-90",
+        "ruleEra": "current"
+      },
       {
         "date": "2026-12-24",
         "main": [
@@ -14783,10 +14986,10 @@
         "bonus": [
           85
         ],
-        "jackpot": 62.1,
+        "jackpot": null,
         "lotteryId": "superEnalotto",
-        "source": "SuperEnalotto.net",
-        "sourceUrl": "https://www.superenalotto.net/en/results/03-12-2026",
+        "source": "National-Lottery.com / SuperEnalotto",
+        "sourceUrl": "https://www.national-lottery.com/superenalotto/results/2026-archive",
         "drawId": null,
         "superStar": 52,
         "ruleVersion": "superenalotto-6-90",
@@ -14844,10 +15047,10 @@
         "bonus": [
           47
         ],
-        "jackpot": 61.3,
+        "jackpot": null,
         "lotteryId": "superEnalotto",
-        "source": "SuperEnalotto.net",
-        "sourceUrl": "https://www.superenalotto.net/en/results/01-12-2026",
+        "source": "National-Lottery.com / SuperEnalotto",
+        "sourceUrl": "https://www.national-lottery.com/superenalotto/results/2026-archive",
         "drawId": null,
         "superStar": 37,
         "ruleVersion": "superenalotto-6-90",
@@ -15684,131 +15887,31 @@
           }
         ],
         "currency": "EUR"
-      },
-      {
-        "date": "2026-11-06",
-        "main": [
-          5,
-          20,
-          28,
-          47,
-          50,
-          67
-        ],
-        "bonus": [
-          87
-        ],
-        "jackpot": null,
-        "lotteryId": "superEnalotto",
-        "source": "National-Lottery.com / SuperEnalotto",
-        "sourceUrl": "https://www.national-lottery.com/superenalotto/results/2026-archive",
-        "drawId": null,
-        "superStar": 14,
-        "ruleVersion": "superenalotto-6-90",
-        "ruleEra": "current",
-        "payoutTiers": [
-          {
-            "match": "6",
-            "label": "Match 6",
-            "prizeAmount": 50345290.98,
-            "winners": 0
-          },
-          {
-            "match": "5+1",
-            "label": "Match 5 + Jolly",
-            "prizeAmount": 0,
-            "winners": 0
-          },
-          {
-            "match": "5+0",
-            "label": "Match 5",
-            "prizeAmount": 32961.39,
-            "winners": 4
-          },
-          {
-            "match": "4",
-            "label": "Match 4",
-            "prizeAmount": 498.56,
-            "winners": 440
-          },
-          {
-            "match": "3",
-            "label": "Match 3",
-            "prizeAmount": 25.08,
-            "winners": 19508
-          },
-          {
-            "match": "2",
-            "label": "Match 2",
-            "prizeAmount": 5,
-            "winners": 280771
-          }
-        ],
-        "currency": "EUR"
-      },
-      {
-        "date": "2026-11-05",
-        "main": [
-          17,
-          21,
-          28,
-          29,
-          51,
-          56
-        ],
-        "bonus": [
-          30
-        ],
-        "jackpot": null,
-        "lotteryId": "superEnalotto",
-        "source": "National-Lottery.com / SuperEnalotto",
-        "sourceUrl": "https://www.national-lottery.com/superenalotto/results/2026-archive",
-        "drawId": null,
-        "superStar": 90,
-        "payoutTiers": [
-          {
-            "match": "6",
-            "label": "Match 6",
-            "prizeAmount": 49696798.32,
-            "winners": 0
-          },
-          {
-            "match": "5+1",
-            "label": "Match 5 + Jolly",
-            "prizeAmount": 0,
-            "winners": 0
-          },
-          {
-            "match": "5+0",
-            "label": "Match 5",
-            "prizeAmount": 55071.38,
-            "winners": 3
-          },
-          {
-            "match": "4",
-            "label": "Match 4",
-            "prizeAmount": 464.59,
-            "winners": 544
-          },
-          {
-            "match": "3",
-            "label": "Match 3",
-            "prizeAmount": 27.93,
-            "winners": 21155
-          },
-          {
-            "match": "2",
-            "label": "Match 2",
-            "prizeAmount": 5,
-            "winners": 326777
-          }
-        ],
-        "currency": "EUR",
-        "ruleVersion": "superenalotto-6-90",
-        "ruleEra": "current"
       }
     ],
     "lottoMax": [
+      {
+        "date": "2026-12-29",
+        "main": [
+          3,
+          4,
+          10,
+          12,
+          34,
+          35,
+          37
+        ],
+        "bonus": [
+          33
+        ],
+        "jackpot": null,
+        "lotteryId": "lottoMax",
+        "source": "lottomaxnumbers.com",
+        "sourceUrl": "https://www.lottomaxnumbers.com/numbers/2026",
+        "drawId": null,
+        "ruleVersion": "lottomax-7-52",
+        "ruleEra": "current"
+      },
       {
         "date": "2026-12-25",
         "main": [
@@ -15954,28 +16057,6 @@
         ],
         "bonus": [
           5
-        ],
-        "jackpot": null,
-        "lotteryId": "lottoMax",
-        "source": "lottomaxnumbers.com",
-        "sourceUrl": "https://www.lottomaxnumbers.com/numbers/2026",
-        "drawId": null,
-        "ruleVersion": "lottomax-7-52",
-        "ruleEra": "current"
-      },
-      {
-        "date": "2026-12-01",
-        "main": [
-          11,
-          19,
-          21,
-          25,
-          28,
-          32,
-          49
-        ],
-        "bonus": [
-          18
         ],
         "jackpot": null,
         "lotteryId": "lottoMax",
