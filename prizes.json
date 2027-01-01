@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2027-01-01",
   "generatedBy": "scripts/update-results-db.mjs --prizes-out",
   "purpose": "public-prize-and-winner-statistics",
   "containsHistoricalWinningNumbers": false,
@@ -85876,6 +85876,70 @@
     ],
     "powerball": [
       {
+        "date": "2026-12-30",
+        "lotteryId": "powerball",
+        "currency": "USD",
+        "jackpot": 146,
+        "payoutTiers": [
+          {
+            "match": "5+1",
+            "label": "5+1",
+            "prizeAmount": 146000000,
+            "winners": 0
+          },
+          {
+            "match": "5+0",
+            "label": "5+0",
+            "prizeAmount": 1000000,
+            "winners": 2
+          },
+          {
+            "match": "4+1",
+            "label": "4+1",
+            "prizeAmount": 50000,
+            "winners": 12
+          },
+          {
+            "match": "4+0",
+            "label": "4+0",
+            "prizeAmount": 100,
+            "winners": 448
+          },
+          {
+            "match": "3+1",
+            "label": "3+1",
+            "prizeAmount": 100,
+            "winners": 1024
+          },
+          {
+            "match": "3+0",
+            "label": "3+0",
+            "prizeAmount": 7,
+            "winners": 25352
+          },
+          {
+            "match": "2+1",
+            "label": "2+1",
+            "prizeAmount": 7,
+            "winners": 19289
+          },
+          {
+            "match": "1+1",
+            "label": "1+1",
+            "prizeAmount": 4,
+            "winners": 133505
+          },
+          {
+            "match": "0+1",
+            "label": "0+1",
+            "prizeAmount": 4,
+            "winners": 296150
+          }
+        ],
+        "source": "Powerball",
+        "sourceUrl": "https://www.powerball.com/draw-result?date=2026-12-30&gc=powerball"
+      },
+      {
         "date": "2026-12-28",
         "lotteryId": "powerball",
         "currency": "USD",
@@ -86775,7 +86839,7 @@
         "date": "2026-11-25",
         "lotteryId": "powerball",
         "currency": "USD",
-        "jackpot": 34,
+        "jackpot": null,
         "payoutTiers": [
           {
             "match": "5+1",
@@ -86832,8 +86896,8 @@
             "winners": 246650
           }
         ],
-        "source": "Powerball",
-        "sourceUrl": "https://www.powerball.com/draw-result?date=2026-11-25&gc=powerball"
+        "source": "NY Open Data / Powerball",
+        "sourceUrl": "https://www.powerball.com/previous-results"
       },
       {
         "date": "2026-11-23",
@@ -110274,6 +110338,52 @@
     ],
     "superEnalotto": [
       {
+        "date": "2026-12-31",
+        "lotteryId": "superEnalotto",
+        "currency": "EUR",
+        "jackpot": 75.1,
+        "payoutTiers": [
+          {
+            "match": "6",
+            "label": "Match 6",
+            "prizeAmount": 75065638.07,
+            "winners": 0
+          },
+          {
+            "match": "5+1",
+            "label": "Match 5 + Jolly",
+            "prizeAmount": 0,
+            "winners": 0
+          },
+          {
+            "match": "5+0",
+            "label": "Match 5",
+            "prizeAmount": 40956.87,
+            "winners": 5
+          },
+          {
+            "match": "4",
+            "label": "Match 4",
+            "prizeAmount": 493.12,
+            "winners": 421
+          },
+          {
+            "match": "3",
+            "label": "Match 3",
+            "prizeAmount": 35.5,
+            "winners": 17657
+          },
+          {
+            "match": "2",
+            "label": "Match 2",
+            "prizeAmount": 6.36,
+            "winners": 306403
+          }
+        ],
+        "source": "SuperEnalotto.net",
+        "sourceUrl": "https://www.superenalotto.net/en/results/31-12-2026"
+      },
+      {
         "date": "2026-12-29",
         "lotteryId": "superEnalotto",
         "currency": "EUR",
@@ -110921,7 +111031,7 @@
         "date": "2026-12-04",
         "lotteryId": "superEnalotto",
         "currency": "EUR",
-        "jackpot": 62.8,
+        "jackpot": null,
         "payoutTiers": [
           {
             "match": "6",
@@ -110960,8 +111070,8 @@
             "winners": 215138
           }
         ],
-        "source": "SuperEnalotto.net",
-        "sourceUrl": "https://www.superenalotto.net/en/results/04-12-2026"
+        "source": "National-Lottery.com / SuperEnalotto",
+        "sourceUrl": "https://www.national-lottery.com/superenalotto/results/2026-archive"
       },
       {
         "date": "2026-12-03",
@@ -119396,6 +119506,70 @@
     ],
     "powerballAustralia": [
       {
+        "date": "2026-12-31",
+        "lotteryId": "powerballAustralia",
+        "currency": "AUD",
+        "jackpot": 22,
+        "payoutTiers": [
+          {
+            "match": "7+1",
+            "label": "Division 1",
+            "prizeAmount": 22029233.47,
+            "winners": 2
+          },
+          {
+            "match": "7+0",
+            "label": "Division 2",
+            "prizeAmount": 440415.5,
+            "winners": 2
+          },
+          {
+            "match": "6+1",
+            "label": "Division 3",
+            "prizeAmount": 12522.4,
+            "winners": 87
+          },
+          {
+            "match": "6+0",
+            "label": "Division 4",
+            "prizeAmount": 631.05,
+            "winners": 1506
+          },
+          {
+            "match": "5+1",
+            "label": "Division 5",
+            "prizeAmount": 226.7,
+            "winners": 3170
+          },
+          {
+            "match": "4+1",
+            "label": "Division 6",
+            "prizeAmount": 93.9,
+            "winners": 47646
+          },
+          {
+            "match": "5+0",
+            "label": "Division 7",
+            "prizeAmount": 58.4,
+            "winners": 59548
+          },
+          {
+            "match": "3+1",
+            "label": "Division 8",
+            "prizeAmount": 24.2,
+            "winners": 306431
+          },
+          {
+            "match": "2+1",
+            "label": "Division 9",
+            "prizeAmount": 14.1,
+            "winners": 904960
+          }
+        ],
+        "source": "The Lott",
+        "sourceUrl": "https://www.thelott.com/powerball/results"
+      },
+      {
         "date": "2026-12-24",
         "lotteryId": "powerballAustralia",
         "currency": "AUD",
@@ -119983,7 +120157,7 @@
         "date": "2026-10-22",
         "lotteryId": "powerballAustralia",
         "currency": "AUD",
-        "jackpot": 10,
+        "jackpot": null,
         "payoutTiers": [
           {
             "match": "7+1",
@@ -120040,8 +120214,8 @@
             "winners": 391883
           }
         ],
-        "source": "The Lott",
-        "sourceUrl": "https://www.thelott.com/powerball/results",
+        "source": "Australia National Lottery / The Lott",
+        "sourceUrl": "https://australia.national-lottery.com/powerball/results-archive-2026",
         "jackpotRolledOver": true
       },
       {
