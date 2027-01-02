@@ -15,10 +15,10 @@
     "powerballAustralia": 10
   },
   "snapshot": {
-    "generatedAt": "2027-01-02T19:09:12.598Z",
-    "sourceFetchedAt": "2027-01-02T19:09:12.598Z",
+    "generatedAt": "2027-01-02T19:38:49.747Z",
+    "sourceFetchedAt": "2027-01-02T19:38:49.747Z",
     "updaterVersion": "update-results-db@2.0",
-    "snapshotVersion": "f25402c5776865a0",
+    "snapshotVersion": "1e06122adc02abc2",
     "updatedAt": "2027-01-02",
     "latestDrawByGame": {
       "lotto": "2027-01-02",
@@ -27,7 +27,7 @@
       "powerball": "2026-12-30",
       "megaMillions": "2027-01-01",
       "euroMillions": "2027-01-01",
-      "superEnalotto": "2026-12-31",
+      "superEnalotto": "2027-01-02",
       "lottoMax": "2027-01-01",
       "powerballAustralia": "2026-12-31"
     },
@@ -38,7 +38,7 @@
       "powerball": 1453,
       "megaMillions": 182,
       "euroMillions": 1072,
-      "superEnalotto": 4328,
+      "superEnalotto": 4329,
       "lottoMax": 76,
       "powerballAustralia": 455
     },
@@ -82,8 +82,8 @@
       "superEnalotto": {
         "status": "ok",
         "source": "National-Lottery.com / Lottologia",
-        "fetched": 4328,
-        "merged": 4328
+        "fetched": 4329,
+        "merged": 4329
       },
       "lottoMax": {
         "status": "ok",
@@ -14059,6 +14059,28 @@
     ],
     "superEnalotto": [
       {
+        "date": "2027-01-02",
+        "main": [
+          35,
+          39,
+          68,
+          70,
+          77,
+          80
+        ],
+        "bonus": [
+          31
+        ],
+        "jackpot": null,
+        "lotteryId": "superEnalotto",
+        "source": "National-Lottery.com / SuperEnalotto",
+        "sourceUrl": "https://www.national-lottery.com/superenalotto/results/2027-archive",
+        "drawId": null,
+        "superStar": 57,
+        "ruleVersion": "superenalotto-6-90",
+        "ruleEra": "current"
+      },
+      {
         "date": "2026-12-31",
         "main": [
           20,
@@ -14925,10 +14947,10 @@
         "bonus": [
           41
         ],
-        "jackpot": 63.6,
+        "jackpot": null,
         "lotteryId": "superEnalotto",
-        "source": "SuperEnalotto.net",
-        "sourceUrl": "https://www.superenalotto.net/en/results/05-12-2026",
+        "source": "National-Lottery.com / SuperEnalotto",
+        "sourceUrl": "https://www.national-lottery.com/superenalotto/results/2026-archive",
         "drawId": null,
         "superStar": 32,
         "payoutTiers": [
@@ -15823,67 +15845,6 @@
             "label": "Match 2",
             "prizeAmount": 5,
             "winners": 313965
-          }
-        ],
-        "currency": "EUR"
-      },
-      {
-        "date": "2026-11-10",
-        "main": [
-          47,
-          73,
-          74,
-          78,
-          82,
-          90
-        ],
-        "bonus": [
-          4
-        ],
-        "jackpot": null,
-        "lotteryId": "superEnalotto",
-        "source": "National-Lottery.com / SuperEnalotto",
-        "sourceUrl": "https://www.national-lottery.com/superenalotto/results/2026-archive",
-        "drawId": null,
-        "superStar": 64,
-        "ruleVersion": "superenalotto-6-90",
-        "ruleEra": "current",
-        "payoutTiers": [
-          {
-            "match": "6",
-            "label": "Match 6",
-            "prizeAmount": 52025198.5,
-            "winners": 0
-          },
-          {
-            "match": "5+1",
-            "label": "Match 5 + Jolly",
-            "prizeAmount": 0,
-            "winners": 0
-          },
-          {
-            "match": "5+0",
-            "label": "Match 5",
-            "prizeAmount": 27740.79,
-            "winners": 6
-          },
-          {
-            "match": "4",
-            "label": "Match 4",
-            "prizeAmount": 480.09,
-            "winners": 529
-          },
-          {
-            "match": "3",
-            "label": "Match 3",
-            "prizeAmount": 34.55,
-            "winners": 17212
-          },
-          {
-            "match": "2",
-            "label": "Match 2",
-            "prizeAmount": 5.86,
-            "winners": 270126
           }
         ],
         "currency": "EUR"
