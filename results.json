@@ -15,13 +15,13 @@
     "powerballAustralia": 10
   },
   "snapshot": {
-    "generatedAt": "2027-01-02T18:58:28.265Z",
-    "sourceFetchedAt": "2027-01-02T18:58:28.265Z",
+    "generatedAt": "2027-01-02T19:09:12.598Z",
+    "sourceFetchedAt": "2027-01-02T19:09:12.598Z",
     "updaterVersion": "update-results-db@2.0",
-    "snapshotVersion": "090d431ea8dead56",
+    "snapshotVersion": "f25402c5776865a0",
     "updatedAt": "2027-01-02",
     "latestDrawByGame": {
-      "lotto": "2026-12-26",
+      "lotto": "2027-01-02",
       "vikinglotto": "2026-12-30",
       "eurojackpot": "2027-01-01",
       "powerball": "2026-12-30",
@@ -32,7 +32,7 @@
       "powerballAustralia": "2026-12-31"
     },
     "recordCountByGame": {
-      "lotto": 615,
+      "lotto": 616,
       "vikinglotto": 291,
       "eurojackpot": 499,
       "powerball": 1453,
@@ -47,7 +47,7 @@
         "status": "ok",
         "source": "Norsk Tipping",
         "fetched": 783,
-        "merged": 615
+        "merged": 616
       },
       "vikinglotto": {
         "status": "ok",
@@ -940,6 +940,62 @@
   "games": {
     "lotto": [
       {
+        "date": "2027-01-02",
+        "main": [
+          3,
+          5,
+          6,
+          20,
+          21,
+          26,
+          28
+        ],
+        "bonus": [
+          15
+        ],
+        "jackpot": 4.8,
+        "lotteryId": "lotto",
+        "source": "Norsk Tipping",
+        "sourceUrl": "https://www.norsk-tipping.no/lotteri/lotto/resultater",
+        "drawId": 1600,
+        "currency": "NOK",
+        "payoutTiers": [
+          {
+            "match": "7",
+            "label": "7 rette",
+            "prizeAmount": 4846605,
+            "winners": 3
+          },
+          {
+            "match": "6+1",
+            "label": "6 + 1 rette",
+            "prizeAmount": 97710,
+            "winners": 21
+          },
+          {
+            "match": "6",
+            "label": "6 rette",
+            "prizeAmount": 4465,
+            "winners": 481
+          },
+          {
+            "match": "5",
+            "label": "5 rette",
+            "prizeAmount": 110,
+            "winners": 20841
+          },
+          {
+            "match": "4",
+            "label": "4 rette",
+            "prizeAmount": 50,
+            "winners": 301678
+          }
+        ],
+        "drawName": "LOTTO-02.01.2027 18:30",
+        "ruleVersion": "lotto-7-34-1",
+        "ruleEra": "current"
+      },
+      {
         "date": "2026-12-26",
         "main": [
           2,
@@ -1726,62 +1782,6 @@
           }
         ],
         "drawName": "LOTTO-26.09.2026 18:30",
-        "ruleVersion": "lotto-7-34-1",
-        "ruleEra": "current"
-      },
-      {
-        "date": "2026-09-19",
-        "main": [
-          6,
-          14,
-          24,
-          26,
-          31,
-          32,
-          33
-        ],
-        "bonus": [
-          11
-        ],
-        "jackpot": 14.3,
-        "lotteryId": "lotto",
-        "source": "Norsk Tipping",
-        "sourceUrl": "https://www.norsk-tipping.no/lotteri/lotto/resultater",
-        "drawId": 1585,
-        "currency": "NOK",
-        "payoutTiers": [
-          {
-            "match": "7",
-            "label": "7 rette",
-            "prizeAmount": 14255430,
-            "winners": 1
-          },
-          {
-            "match": "6+1",
-            "label": "6 + 1 rette",
-            "prizeAmount": 125740,
-            "winners": 16
-          },
-          {
-            "match": "6",
-            "label": "6 rette",
-            "prizeAmount": 5240,
-            "winners": 402
-          },
-          {
-            "match": "5",
-            "label": "5 rette",
-            "prizeAmount": 130,
-            "winners": 17570
-          },
-          {
-            "match": "4",
-            "label": "4 rette",
-            "prizeAmount": 55,
-            "winners": 261787
-          }
-        ],
-        "drawName": "LOTTO-19.09.2026 18:30",
         "ruleVersion": "lotto-7-34-1",
         "ruleEra": "current"
       }
