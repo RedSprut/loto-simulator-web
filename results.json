@@ -15,10 +15,10 @@
     "powerballAustralia": 10
   },
   "snapshot": {
-    "generatedAt": "2027-01-02T05:22:12.718Z",
-    "sourceFetchedAt": "2027-01-02T05:22:12.718Z",
+    "generatedAt": "2027-01-02T05:52:46.135Z",
+    "sourceFetchedAt": "2027-01-02T05:52:46.135Z",
     "updaterVersion": "update-results-db@2.0",
-    "snapshotVersion": "1e6b1f77cc5ab6ce",
+    "snapshotVersion": "5aae7d6e1a69b23f",
     "updatedAt": "2027-01-02",
     "latestDrawByGame": {
       "lotto": "2026-12-26",
@@ -28,7 +28,7 @@
       "megaMillions": "2026-12-29",
       "euroMillions": "2027-01-01",
       "superEnalotto": "2026-12-31",
-      "lottoMax": "2026-12-29",
+      "lottoMax": "2027-01-01",
       "powerballAustralia": "2026-12-31"
     },
     "recordCountByGame": {
@@ -39,7 +39,7 @@
       "megaMillions": 181,
       "euroMillions": 1072,
       "superEnalotto": 4328,
-      "lottoMax": 75,
+      "lottoMax": 76,
       "powerballAustralia": 455
     },
     "sourceStatusByGame": {
@@ -88,8 +88,8 @@
       "lottoMax": {
         "status": "ok",
         "source": "WCLC",
-        "fetched": 104,
-        "merged": 75
+        "fetched": 105,
+        "merged": 76
       },
       "powerballAustralia": {
         "status": "ok",
@@ -15891,6 +15891,28 @@
     ],
     "lottoMax": [
       {
+        "date": "2027-01-01",
+        "main": [
+          2,
+          3,
+          14,
+          19,
+          29,
+          30,
+          48
+        ],
+        "bonus": [
+          6
+        ],
+        "jackpot": null,
+        "lotteryId": "lottoMax",
+        "source": "lottomaxnumbers.com",
+        "sourceUrl": "https://www.lottomaxnumbers.com/numbers/2027",
+        "drawId": null,
+        "ruleVersion": "lottomax-7-52",
+        "ruleEra": "current"
+      },
+      {
         "date": "2026-12-29",
         "main": [
           3,
@@ -16035,28 +16057,6 @@
         ],
         "bonus": [
           18
-        ],
-        "jackpot": null,
-        "lotteryId": "lottoMax",
-        "source": "lottomaxnumbers.com",
-        "sourceUrl": "https://www.lottomaxnumbers.com/numbers/2026",
-        "drawId": null,
-        "ruleVersion": "lottomax-7-52",
-        "ruleEra": "current"
-      },
-      {
-        "date": "2026-12-04",
-        "main": [
-          20,
-          22,
-          24,
-          36,
-          38,
-          44,
-          45
-        ],
-        "bonus": [
-          5
         ],
         "jackpot": null,
         "lotteryId": "lottoMax",
