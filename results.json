@@ -15,8 +15,8 @@
     "powerballAustralia": 10
   },
   "snapshot": {
-    "generatedAt": "2027-01-02T20:09:17.972Z",
-    "sourceFetchedAt": "2027-01-02T20:09:17.972Z",
+    "generatedAt": "2027-01-02T20:40:16.061Z",
+    "sourceFetchedAt": "2027-01-02T20:40:16.061Z",
     "updaterVersion": "update-results-db@2.0",
     "snapshotVersion": "1e06122adc02abc2",
     "updatedAt": "2027-01-02",
@@ -14071,14 +14071,53 @@
         "bonus": [
           31
         ],
-        "jackpot": null,
+        "jackpot": 75.9,
         "lotteryId": "superEnalotto",
-        "source": "National-Lottery.com / SuperEnalotto",
-        "sourceUrl": "https://www.national-lottery.com/superenalotto/results/2027-archive",
+        "source": "SuperEnalotto.net",
+        "sourceUrl": "https://www.superenalotto.net/en/results/02-01-2027",
         "drawId": null,
         "superStar": 57,
         "ruleVersion": "superenalotto-6-90",
-        "ruleEra": "current"
+        "ruleEra": "current",
+        "payoutTiers": [
+          {
+            "match": "6",
+            "label": "Match 6",
+            "prizeAmount": 75900000,
+            "winners": 0
+          },
+          {
+            "match": "5+1",
+            "label": "Match 5 + Jolly",
+            "prizeAmount": 0,
+            "winners": 0
+          },
+          {
+            "match": "5+0",
+            "label": "Match 5",
+            "prizeAmount": 36330.8,
+            "winners": 5
+          },
+          {
+            "match": "4",
+            "label": "Match 4",
+            "prizeAmount": 437.07,
+            "winners": 424
+          },
+          {
+            "match": "3",
+            "label": "Match 3",
+            "prizeAmount": 34.17,
+            "winners": 16306
+          },
+          {
+            "match": "2",
+            "label": "Match 2",
+            "prizeAmount": 6.42,
+            "winners": 269075
+          }
+        ],
+        "currency": "EUR"
       },
       {
         "date": "2026-12-31",
